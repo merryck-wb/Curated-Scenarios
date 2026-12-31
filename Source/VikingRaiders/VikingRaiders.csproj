@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>CS_VikingRaiders</AssemblyName>
+    <RootNamespace>CS.VikingRaiders</RootNamespace>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GameDir>..\..\..\..\</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(GameDir)UnityStubs.dll" Private="false" />
+    <Reference Include="$(GameDir)Waylith.dll" Private="false" />
+    <Reference Include="..\..\Common\Assemblies\CS_Common.dll" Private="false" />
+    <Reference Include="$(GameDir)..\..\workshop\content\294100\2023507013\1.7\Assemblies\KCSG.dll" Private="false" />
+  </ItemGroup>
+</Project>

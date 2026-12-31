@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>CS_RunawayLovers</defName>
+		<label>Runaway Lovers</label>
+		<description>Your families had already chosen who each of you would marry, and neither would listen when you said no. So you left a letter, packed what you could carry, and rode off with the horses in the middle of the night. You have come far enough that nobody here knows your names. Now you can build a home together, on your own terms.</description>
+		<modExtensions>
+			<li Class="ProgressionScenarios.ScenarioExtension" MayRequire="ferny.ProgressionScenarios">
+				<iconPath>CS_RunawayLovers</iconPath>
+			</li>
+		</modExtensions>
+		<scenario>
+			<summary>Two runaways start a new life together.</summary>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>CS_RunawayLovers</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>Your families had already chosen who each of you would marry, and neither would listen when you said no. So you left a letter, packed what you could carry, and rode off with the horses in the middle of the night.\n\nYou have come far enough that nobody here knows your names. Now you can build a home together, on your own terms.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+				<li Class="CS.RunawayLovers.ScenPart_ConfigureCouple">
+					<def>CS_ConfigureCouple</def>
+					<pawnChoiceCount>2</pawnChoiceCount>
+					<kindCounts>
+						<li>
+							<kindDef>CS_Runaway</kindDef>
+							<count>2</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+					</kindCounts>
+					<femaleApparel>
+						<li>VFEM2_Apparel_DameDress</li>
+					</femaleApparel>
+					<sharedMemory>CS_RanAwayWithMe</sharedMemory>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>Standing</method>
+					<visible>false</visible>
+				</li>
+				<li Class="ScenPart_StartingAnimal">
+					<def>StartingAnimal</def>
+					<animalKind>Horse</animalKind>
+					<count>2</count>
+					<bondToRandomPlayerPawnChance>0</bondToRandomPlayerPawnChance>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Pemmican</thingDef>
+					<count>250</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineHerbal</thingDef>
+					<count>10</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Silver</thingDef>
+					<count>300</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>BedrollDouble</thingDef>
+					<stuff>Cloth</stuff>
+					<count>1</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Bow_Short</thingDef>
+					<quality>Normal</quality>
+					<count>1</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>VFEM2_MeleeWeapon_Shortsword</thingDef>
+					<stuff>Steel</stuff>
+					<quality>Normal</quality>
+					<count>1</count>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Healroot_SeedBundle</thingDef>
+				</li>
+				<li Class="RandomVegetables.ScenPart_RandomSeedBundles" MayRequire="ferny.progressionagriculture">
+					<def>RandomSeedBundles</def>
+					<_itemCount>1</_itemCount>
+				</li>
+				<li Class="UIRethemed.LoadingScreen.ScenPart_LoadingBackground" MayRequire="LazyFridayStudio.UIRethemed.LoadingScreen">
+					<def>UIRethemedLoadingScreen_Background</def>
+					<background>Neolithic</background>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+</Defs>

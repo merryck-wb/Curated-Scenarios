@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Curated Scenarios</name>
+	<author>Mocho</author>
+	<packageId>Mocho.CuratedScenarios</packageId>
+	<description>Adds ten new scenarios. Each one only appears if you have the mods it needs.
+
+Medieval and earlier
+- Disgraced Knight: Vanilla Factions Expanded - Medieval 2
+- Lost Legion: Vanilla Factions Expanded - Classical
+- Moonlit Exile: Vanilla Factions Expanded - Medieval 2 and Vanilla Races Expanded - Lycanthrope
+- Roadside Inn: Hospitality and Vanilla Factions Expanded - Medieval 2
+- Runaway Lovers: Vanilla Factions Expanded - Medieval 2
+- Viking Raiders: Vanilla Factions Expanded - Medieval 2
+
+Industrial and later
+- Awakened Cryptowarrior: Vanilla Quests Expanded - Cryptoforge
+- Frontier Hospital: Hospital
+- Homestead: Biotech and Vanilla Factions Expanded - Settlers
+- Void Hunt: Anomaly and Vanilla Races Expanded - Archon</description>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<loadAfter>
+		<li>Ludeon.RimWorld.Biotech</li>
+		<li>Ludeon.RimWorld.Anomaly</li>
+		<li>ferny.ProgressionScenarios</li>
+		<li>ferny.progressionsoundtrack</li>
+		<li>vanillaracesexpanded.archon</li>
+		<li>vanillaracesexpanded.lycanthrope</li>
+		<li>OskarPotocki.VFE.Classical</li>
+		<li>OskarPotocki.VFE.Medieval2</li>
+		<li>OskarPotocki.VanillaFactionsExpanded.SettlersModule</li>
+		<li>Orion.Hospitality</li>
+		<li>Adamas.Hospital</li>
+		<li>VanillaExpanded.VFEMedical</li>
+		<li>VanillaExpanded.VAPPE</li>
+		<li>ReBuild.COTR.DoorsAndCorners</li>
+		<li>vanillaquestsexpanded.ancients</li>
+		<li>vanillaquestsexpanded.cryptoforge</li>
+		<li>VanillaExpanded.VPsycastsE</li>
+		<li>LazyFridayStudio.UIRethemed.LoadingScreen</li>
+	</loadAfter>
+</ModMetaData>

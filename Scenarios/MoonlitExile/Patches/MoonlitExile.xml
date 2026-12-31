@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword" or defName="MeleeWeapon_LongSword"]/weaponTags</xpath>
+		<value>
+			<li>CS_HunterSword</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="Bow_Short"]/weaponTags</xpath>
+		<value>
+			<li>CS_HunterBow</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Vanilla Apparel Expanded</li>
+		</mods>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/PawnKindDef[defName="CS_WerewolfHunter" or defName="CS_HunterSwordsman" or defName="CS_MasterHunter"]/apparelRequired/li[text()="Apparel_BasicShirt"]</xpath>
+			<value>
+				<li>VAE_Apparel_Tunic</li>
+			</value>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/FactionDef[defName="Empire"]/permanentEnemyToEveryoneExcept</xpath>
+			<value>
+				<li>CS_MoonlitExile</li>
+			</value>
+		</match>
+	</Operation>
+</Patch>

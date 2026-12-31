@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>CS_Homestead</defName>
+		<label>Homestead</label>
+		<description>For years your family farmed another man's land, and most of every harvest went to paying the rent. Out on the frontier, land belongs to whoever settles it. You saved what you could, bought two muffalo and a donkey, and left before the next rent came due. The last town is weeks behind you. Now it's time to build a home of your own.</description>
+		<modExtensions>
+			<li Class="ProgressionScenarios.ScenarioExtension" MayRequire="ferny.ProgressionScenarios">
+				<iconPath>CS_Homestead</iconPath>
+			</li>
+		</modExtensions>
+		<scenario>
+			<summary>A family settles on the frontier with a pair of muffalo and a donkey.</summary>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>CS_Homestead</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>For years your family farmed another man's land, and most of every harvest went to paying the rent. Out on the frontier, land belongs to whoever settles it. You saved what you could, bought two muffalo and a donkey, and left before the next rent came due.\n\nThe last town is weeks behind you. Now it's time to build a home of your own.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+				<li Class="CS.Homestead.ScenPart_ConfigureFamily">
+					<def>CS_ConfigureFamily</def>
+					<pawnChoiceCount>3</pawnChoiceCount>
+					<childKind>CS_HomesteadChild</childKind>
+					<kindCounts>
+						<li>
+							<kindDef>CS_HomesteadFather</kindDef>
+							<count>1</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+						<li>
+							<kindDef>CS_HomesteadMother</kindDef>
+							<count>1</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+						<li>
+							<kindDef>CS_HomesteadChild</kindDef>
+							<count>1</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+					</kindCounts>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>Standing</method>
+					<visible>false</visible>
+				</li>
+				<li Class="CS.Homestead.ScenPart_StartingLivestock">
+					<def>CS_StartingLivestock</def>
+					<animalKind>Muffalo</animalKind>
+					<females>1</females>
+					<males>1</males>
+				</li>
+				<li Class="ScenPart_StartingAnimal">
+					<def>StartingAnimal</def>
+					<animalKind>Donkey</animalKind>
+					<count>1</count>
+				</li>
+				<li Class="ScenPart_StartingAnimal">
+					<def>StartingAnimal</def>
+					<animalKind>LabradorRetriever</animalKind>
+					<count>1</count>
+					<bondToRandomPlayerPawnChance>1.0</bondToRandomPlayerPawnChance>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>VFES_Gun_HuntingRifle</thingDef>
+					<count>1</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>VFES_Gun_DoubleBarreledShotgun</thingDef>
+					<count>1</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>BedrollDouble</thingDef>
+					<stuff>Cloth</stuff>
+					<count>1</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Bedroll</thingDef>
+					<stuff>Cloth</stuff>
+					<count>1</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Pemmican</thingDef>
+					<count>400</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>WoodLog</thingDef>
+					<count>300</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineIndustrial</thingDef>
+					<count>10</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Silver</thingDef>
+					<count>150</count>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Healroot_SeedBundle</thingDef>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Cotton_SeedBundle</thingDef>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Psychoid_SeedBundle</thingDef>
+				</li>
+				<li Class="RandomVegetables.ScenPart_RandomSeedBundles" MayRequire="ferny.progressionagriculture">
+					<def>RandomSeedBundles</def>
+					<_itemCount>2</_itemCount>
+				</li>
+				<li Class="UIRethemed.LoadingScreen.ScenPart_LoadingBackground" MayRequire="LazyFridayStudio.UIRethemed.LoadingScreen">
+					<def>UIRethemedLoadingScreen_Background</def>
+					<background>Neolithic</background>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+</Defs>

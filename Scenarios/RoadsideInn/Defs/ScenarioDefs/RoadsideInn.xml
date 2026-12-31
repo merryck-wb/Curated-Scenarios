@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>CS_RoadsideInn</defName>
+		<label>Roadside Inn</label>
+		<description>Travelers used to stop at this inn every night for a hot meal and a warm bed. It has stood empty since the old innkeeper died, and the three of you spent most of your savings to buy it. Part of the roof has fallen in and the storeroom is nearly bare, but if you can get it running again, the travelers may come back.</description>
+		<modExtensions>
+			<li Class="ProgressionScenarios.ScenarioExtension" MayRequire="ferny.ProgressionScenarios">
+				<iconPath>CS_RoadsideInn</iconPath>
+			</li>
+		</modExtensions>
+		<scenario>
+			<summary>Three new owners take over an abandoned inn.</summary>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>CS_RoadsideInn</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>Travelers used to stop at this inn every night for a hot meal and a warm bed. It has stood empty since the old innkeeper died, and the three of you spent most of your savings to buy it.\n\nPart of the roof has fallen in and the storeroom is nearly bare, but if you can get it running again, the travelers may come back.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+					<def>CS_ConfigurePawnsKindDefs</def>
+					<pawnChoiceCount>8</pawnChoiceCount>
+					<leftBehindPawnKind>CS_InnOwner</leftBehindPawnKind>
+					<kindCounts>
+						<li>
+							<kindDef>CS_InnOwner</kindDef>
+							<count>3</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+					</kindCounts>
+				</li>
+				<li Class="CS.RoadsideInn.ScenPart_FreeProps">
+					<def>CS_FreeProps</def>
+				</li>
+				<li Class="CS.Common.ScenPart_StartingPrefab">
+					<def>CS_StartingPrefab</def>
+					<prefab>CS_RoadsideInn</prefab>
+					<structureLabel>an abandoned inn</structureLabel>
+					<startCell>(16, 0, 14)</startCell>
+					<clearPlants>true</clearPlants>
+					<roofs>
+						<li>(23,6,27,6)</li>
+						<li>(2,7,9,15)</li>
+						<li>(23,7,26,25)</li>
+						<li>(27,9,29,25)</li>
+						<li>(30,11,31,25)</li>
+						<li>(32,12,32,21)</li>
+						<li>(13,15,19,26)</li>
+						<li>(3,16,9,25)</li>
+						<li>(10,17,12,17)</li>
+						<li>(20,17,22,26)</li>
+						<li>(2,19,2,25)</li>
+						<li>(10,19,10,26)</li>
+						<li>(12,19,12,26)</li>
+						<li>(11,20,11,26)</li>
+						<li>(9,26,9,26)</li>
+						<li>(23,26,23,26)</li>
+					</roofs>
+				</li>
+				<li Class="CS.Common.ScenPart_RoadPastStructure">
+					<def>CS_RoadPastStructure</def>
+					<road>DirtRoad</road>
+					<roadRow>2</roadRow>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>Standing</method>
+					<visible>false</visible>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Silver</thingDef>
+					<count>200</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>WoodLog</thingDef>
+					<count>300</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>RawPotatoes</thingDef>
+					<count>200</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>RawCorn</thingDef>
+					<count>100</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Beer</thingDef>
+					<count>15</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineHerbal</thingDef>
+					<count>15</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Bow_Short</thingDef>
+					<count>1</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MeleeWeapon_Club</thingDef>
+					<stuff>WoodLog</stuff>
+					<count>1</count>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Healroot_SeedBundle</thingDef>
+				</li>
+				<li Class="RandomVegetables.ScenPart_RandomSeedBundles" MayRequire="ferny.progressionagriculture">
+					<def>RandomSeedBundles</def>
+					<_itemCount>2</_itemCount>
+				</li>
+				<li Class="UIRethemed.LoadingScreen.ScenPart_LoadingBackground" MayRequire="LazyFridayStudio.UIRethemed.LoadingScreen">
+					<def>UIRethemedLoadingScreen_Background</def>
+					<background>Neolithic</background>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+</Defs>

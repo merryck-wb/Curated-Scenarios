@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="VFEC_Apparel_LegionnaireHelmet"]/apparel/tags</xpath>
+		<value>
+			<li>CS_LegionHelmet</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="VFEC_Shield_Heavy"]</xpath>
+		<value>
+			<apparel>
+				<tags>
+					<li>CS_LegionShield</li>
+				</tags>
+			</apparel>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Vanilla Apparel Expanded</li>
+		</mods>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/PawnKindDef[defName="CS_LostLegionnaire"]/apparelRequired/li[text()="Apparel_BasicShirt"]</xpath>
+			<value>
+				<li>VAE_Apparel_Tunic</li>
+			</value>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/FactionDef[defName="Empire"]/permanentEnemyToEveryoneExcept</xpath>
+			<value>
+				<li>CS_LostLegion</li>
+			</value>
+		</match>
+	</Operation>
+</Patch>

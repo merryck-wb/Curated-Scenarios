@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<PawnKindDef>
+		<defName>CS_InnOwner</defName>
+		<label>inn owner</label>
+		<race>Human</race>
+		<defaultFactionDef>CS_RoadsideInn</defaultFactionDef>
+		<combatPower>40</combatPower>
+		<minGenerationAge>20</minGenerationAge>
+		<maxGenerationAge>60</maxGenerationAge>
+		<backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<itemQuality>Normal</itemQuality>
+		<apparelMoney>0</apparelMoney>
+		<apparelRequired>
+			<li>Apparel_BasicShirt</li>
+			<li>Apparel_Pants</li>
+			<li MayRequire="VanillaExpanded.VAPPE">VAE_Apparel_Apron</li>
+		</apparelRequired>
+		<specificApparelRequirements>
+			<li>
+				<colorGenerator Class="ColorGenerator_Options">
+					<options>
+						<li>
+							<only>(0.47,0.37,0.26)</only>
+						</li>
+						<li>
+							<only>(0.62,0.53,0.38)</only>
+						</li>
+						<li>
+							<only>(0.36,0.43,0.31)</only>
+						</li>
+						<li>
+							<only>(0.52,0.27,0.22)</only>
+						</li>
+						<li>
+							<only>(0.32,0.38,0.47)</only>
+						</li>
+						<li>
+							<only>(0.68,0.63,0.53)</only>
+						</li>
+						<li>
+							<only>(0.57,0.42,0.22)</only>
+						</li>
+						<li>
+							<only>(0.42,0.42,0.4)</only>
+						</li>
+					</options>
+				</colorGenerator>
+			</li>
+			<li>
+				<alternateTagChoices>
+					<li>
+						<tag>CS_InnHat</tag>
+						<chance>0.35</chance>
+					</li>
+				</alternateTagChoices>
+			</li>
+		</specificApparelRequirements>
+		<apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+		<apparelIgnorePollution>true</apparelIgnorePollution>
+		<weaponMoney>0</weaponMoney>
+		<techHediffsMoney>0</techHediffsMoney>
+		<techHediffsChance>0</techHediffsChance>
+		<initialWillRange>0~1</initialWillRange>
+		<initialResistanceRange>10~17</initialResistanceRange>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MedievalCommon</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>
+	</PawnKindDef>
+</Defs>

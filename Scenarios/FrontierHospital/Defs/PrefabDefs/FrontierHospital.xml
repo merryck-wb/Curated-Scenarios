@@ -1,0 +1,668 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<PrefabDef>
+		<defName>CS_FrontierHospital</defName>
+		<size>(35, 23)</size>
+		<rotations>North</rotations>
+		<things>
+			<HiddenConduit>
+				<rects>
+					<li>(28,2,28,14)</li>
+					<li>(7,5,7,14)</li>
+					<li>(16,8,16,14)</li>
+					<li>(1,14,6,14)</li>
+					<li>(8,14,15,14)</li>
+					<li>(17,14,27,14)</li>
+					<li>(29,14,31,14)</li>
+					<li>(31,15,32,15)</li>
+					<li>(32,16,32,18)</li>
+				</rects>
+			</HiddenConduit>
+			<Wall>
+				<rects>
+					<li>(29,0,33,0)</li>
+					<li>(26,1,29,1)</li>
+					<li>(33,1,34,1)</li>
+					<li>(4,2,4,2)</li>
+					<li>(9,2,10,2)</li>
+					<li>(26,2,26,3)</li>
+					<li>(34,2,34,12)</li>
+					<li>(2,3,3,3)</li>
+					<li>(10,3,11,3)</li>
+					<li>(29,3,29,5)</li>
+					<li>(1,4,2,4)</li>
+					<li>(11,4,12,4)</li>
+					<li>(30,4,33,4)</li>
+					<li>(1,5,1,12)</li>
+					<li>(12,5,12,8)</li>
+					<li>(15,5,15,5)</li>
+					<li>(17,5,17,5)</li>
+					<li>(13,6,14,6)</li>
+					<li>(18,6,19,6)</li>
+					<li>(13,7,13,7)</li>
+					<li>(19,7,20,7)</li>
+					<li>(29,7,29,9)</li>
+					<li>(20,8,20,8)</li>
+					<li>(30,8,32,8)</li>
+					<li>(12,10,12,12)</li>
+					<li>(26,11,26,12)</li>
+					<li>(29,11,29,13)</li>
+					<li>(0,12,0,14)</li>
+					<li>(2,12,5,12)</li>
+					<li>(7,12,9,12)</li>
+					<li>(11,12,11,12)</li>
+					<li>(13,12,15,12)</li>
+					<li>(17,12,21,12)</li>
+					<li>(25,12,25,12)</li>
+					<li>(30,12,33,12)</li>
+					<li>(8,15,9,15)</li>
+					<li>(11,15,15,15)</li>
+					<li>(17,15,23,15)</li>
+					<li>(25,15,29,15)</li>
+					<li>(13,16,13,21)</li>
+					<li>(20,16,20,21)</li>
+					<li>(29,16,29,20)</li>
+					<li>(30,17,31,17)</li>
+					<li>(33,17,34,17)</li>
+					<li>(30,18,30,21)</li>
+					<li>(34,18,34,21)</li>
+					<li>(8,20,12,20)</li>
+					<li>(21,20,21,21)</li>
+					<li>(28,20,28,21)</li>
+					<li>(14,21,19,21)</li>
+					<li>(22,21,22,22)</li>
+					<li>(27,21,27,22)</li>
+					<li>(31,21,33,21)</li>
+					<li>(23,22,26,22)</li>
+				</rects>
+				<stuff>BlocksLimestone</stuff>
+			</Wall>
+			<Wall>
+				<rects>
+					<li>(0,15,3,15)</li>
+					<li>(5,15,7,15)</li>
+					<li>(0,16,0,19)</li>
+					<li>(7,16,7,21)</li>
+					<li>(1,19,1,20)</li>
+					<li>(2,20,2,21)</li>
+					<li>(3,21,6,21)</li>
+				</rects>
+				<stuff>BlocksLimestone</stuff>
+			</Wall>
+			<Wall>
+				<rects>
+					<li>(5,2,8,2)</li>
+					<li>(26,4,26,6)</li>
+					<li>(14,5,14,5)</li>
+					<li>(18,5,18,5)</li>
+					<li>(26,8,26,10)</li>
+					<li>(20,9,20,11)</li>
+					<li>(22,12,24,12)</li>
+				</rects>
+				<stuff>BlocksLimestone</stuff>
+			</Wall>
+			<Wall>
+				<rects>
+					<li>(3,2,3,2)</li>
+					<li>(33,8,33,8)</li>
+					<li>(10,12,10,12)</li>
+				</rects>
+				<stuff>BlocksLimestone</stuff>
+				<hp>200</hp>
+			</Wall>
+			<Door>
+				<rects>
+					<li>(29,2,29,2)</li>
+					<li>(16,5,16,5)</li>
+					<li>(29,6,29,6)</li>
+					<li>(26,7,26,7)</li>
+					<li>(12,9,12,9)</li>
+					<li>(29,10,29,10)</li>
+					<li>(6,12,6,12)</li>
+					<li>(16,12,16,12)</li>
+					<li>(29,14,29,14)</li>
+					<li>(4,15,4,15)</li>
+					<li>(10,15,10,15)</li>
+					<li>(16,15,16,15)</li>
+					<li>(24,15,24,15)</li>
+					<li>(32,17,32,17)</li>
+				</rects>
+				<stuff>WoodLog</stuff>
+			</Door>
+			<HospitalBed>
+				<positions>
+					<li>(2, 0, 11)</li>
+					<li>(2, 0, 8)</li>
+					<li>(2, 0, 5)</li>
+				</positions>
+				<relativeRotation>Clockwise</relativeRotation>
+				<stuff>Steel</stuff>
+				<quality>Normal</quality>
+			</HospitalBed>
+			<HospitalBed>
+				<positions>
+					<li>(11, 0, 11)</li>
+					<li>(11, 0, 8)</li>
+					<li>(11, 0, 5)</li>
+				</positions>
+				<relativeRotation>Counterclockwise</relativeRotation>
+				<stuff>Steel</stuff>
+				<quality>Normal</quality>
+			</HospitalBed>
+			<VitalsMonitor>
+				<position>(2, 0, 10)</position>
+				<relativeRotation>Clockwise</relativeRotation>
+			</VitalsMonitor>
+			<VitalsMonitor>
+				<position>(11, 0, 7)</position>
+				<relativeRotation>Counterclockwise</relativeRotation>
+			</VitalsMonitor>
+			<Heater>
+				<positions>
+					<li>(9, 0, 11)</li>
+					<li>(28, 0, 12)</li>
+				</positions>
+			</Heater>
+			<DiningChair>
+				<positions>
+					<li>(25, 0, 17)</li>
+					<li>(24, 0, 6)</li>
+					<li>(32, 0, 1)</li>
+				</positions>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</DiningChair>
+			<PlantPot>
+				<positions>
+					<li>(5, 0, 3)</li>
+					<li>(8, 0, 3)</li>
+					<li>(28, 0, 16)</li>
+					<li>(14, 0, 7)</li>
+					<li>(18, 0, 7)</li>
+					<li>(2, 0, 9)</li>
+					<li>(6, 0, 3)</li>
+					<li>(7, 0, 3)</li>
+					<li>(1, 0, 13)</li>
+					<li>(11, 0, 14)</li>
+					<li>(14, 0, 14)</li>
+					<li>(27, 0, 2)</li>
+					<li>(26, 0, 21)</li>
+					<li>(30, 0, 5)</li>
+				</positions>
+				<stuff>BlocksLimestone</stuff>
+			</PlantPot>
+			<HospitalBed>
+				<position>(4, 0, 19)</position>
+				<relativeRotation>Opposite</relativeRotation>
+				<stuff>Steel</stuff>
+				<quality>Normal</quality>
+			</HospitalBed>
+			<FueledStove>
+				<position>(15, 0, 20)</position>
+			</FueledStove>
+			<Table2x2c>
+				<position>(24, 0, 18)</position>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</Table2x2c>
+			<DiningChair>
+				<positions>
+					<li>(23, 0, 19)</li>
+					<li>(13, 0, 8)</li>
+					<li>(13, 0, 10)</li>
+				</positions>
+				<relativeRotation>Clockwise</relativeRotation>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</DiningChair>
+			<DiningChair>
+				<positions>
+					<li>(19, 0, 11)</li>
+					<li>(19, 0, 10)</li>
+					<li>(19, 0, 9)</li>
+					<li>(19, 0, 8)</li>
+				</positions>
+				<relativeRotation>Counterclockwise</relativeRotation>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</DiningChair>
+			<DiningChair>
+				<positions>
+					<li>(24, 0, 20)</li>
+					<li>(23, 0, 8)</li>
+				</positions>
+				<relativeRotation>Opposite</relativeRotation>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</DiningChair>
+			<Bookcase>
+				<position>(21, 0, 16)</position>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</Bookcase>
+			<Bed>
+				<positions>
+					<li>(33, 0, 11)</li>
+					<li>(33, 0, 7)</li>
+					<li>(33, 0, 3)</li>
+				</positions>
+				<relativeRotation>Counterclockwise</relativeRotation>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</Bed>
+			<EndTable>
+				<positions>
+					<li>(33, 0, 10)</li>
+					<li>(33, 0, 6)</li>
+					<li>(33, 0, 2)</li>
+				</positions>
+				<relativeRotation>Counterclockwise</relativeRotation>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</EndTable>
+			<Dresser>
+				<positions>
+					<li>(31, 0, 11)</li>
+					<li>(31, 0, 7)</li>
+					<li>(31, 0, 3)</li>
+				</positions>
+				<relativeRotation>Opposite</relativeRotation>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</Dresser>
+			<WoodFiredGenerator>
+				<position>(31, 0, 19)</position>
+			</WoodFiredGenerator>
+			<WallLamp>
+				<positions>
+					<li>(6, 0, 17)</li>
+					<li>(19, 0, 17)</li>
+					<li>(10, 0, 4)</li>
+					<li>(28, 0, 8)</li>
+					<li>(28, 0, 4)</li>
+					<li>(33, 0, 9)</li>
+					<li>(33, 0, 5)</li>
+				</positions>
+				<relativeRotation>Clockwise</relativeRotation>
+			</WallLamp>
+			<WallLamp>
+				<positions>
+					<li>(10, 0, 19)</li>
+					<li>(8, 0, 14)</li>
+					<li>(18, 0, 14)</li>
+					<li>(4, 0, 11)</li>
+					<li>(18, 0, 11)</li>
+					<li>(17, 0, 4)</li>
+				</positions>
+			</WallLamp>
+			<WallLamp>
+				<position>(21, 0, 18)</position>
+				<relativeRotation>Counterclockwise</relativeRotation>
+			</WallLamp>
+			<WallLamp>
+				<position>(30, 0, 1)</position>
+				<relativeRotation>Opposite</relativeRotation>
+			</WallLamp>
+			<PatientLandingSpot>
+				<position>(16, 0, 2)</position>
+			</PatientLandingSpot>
+			<MedicineIndustrial>
+				<position>(5, 0, 20)</position>
+				<stackCountRange>8</stackCountRange>
+			</MedicineIndustrial>
+			<MedicineHerbal>
+				<position>(6, 0, 20)</position>
+				<stackCountRange>15</stackCountRange>
+			</MedicineHerbal>
+			<MealSurvivalPack>
+				<positions>
+					<li>(8, 0, 19)</li>
+					<li>(9, 0, 19)</li>
+					<li>(11, 0, 19)</li>
+				</positions>
+				<stackCountRange>10</stackCountRange>
+			</MealSurvivalPack>
+			<Silver>
+				<position>(12, 0, 19)</position>
+				<stackCountRange>250</stackCountRange>
+			</Silver>
+			<WoodLog>
+				<positions>
+					<li>(8, 0, 17)</li>
+					<li>(8, 0, 16)</li>
+				</positions>
+				<stackCountRange>50</stackCountRange>
+			</WoodLog>
+			<RawRice>
+				<positions>
+					<li>(18, 0, 20)</li>
+					<li>(19, 0, 20)</li>
+				</positions>
+				<stackCountRange>75</stackCountRange>
+			</RawRice>
+			<WoodLog>
+				<positions>
+					<li>(33, 0, 20)</li>
+					<li>(33, 0, 19)</li>
+					<li>(33, 0, 18)</li>
+					<li>(31, 0, 18)</li>
+				</positions>
+				<stackCountRange>75</stackCountRange>
+			</WoodLog>
+			<Gun_Revolver>
+				<position>(12, 0, 17)</position>
+				<quality>Normal</quality>
+			</Gun_Revolver>
+			<Gun_BoltActionRifle>
+				<position>(12, 0, 16)</position>
+				<quality>Normal</quality>
+			</Gun_BoltActionRifle>
+			<Table1x2c>
+				<position>(14, 0, 10)</position>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</Table1x2c>
+			<BookcaseSmall>
+				<position>(13, 0, 11)</position>
+				<relativeRotation>Opposite</relativeRotation>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</BookcaseSmall>
+			<ChessTable>
+				<position>(27, 0, 18)</position>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</ChessTable>
+			<Stool>
+				<positions>
+					<li>(27, 0, 19)</li>
+					<li>(27, 0, 17)</li>
+				</positions>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</Stool>
+			<BookcaseSmall>
+				<position>(30, 0, 9)</position>
+				<stuff>WoodLog</stuff>
+				<quality>Normal</quality>
+			</BookcaseSmall>
+			<Column>
+				<positions>
+					<li>(14, 0, 4)</li>
+					<li>(18, 0, 4)</li>
+					<li>(14, 0, 1)</li>
+					<li>(18, 0, 1)</li>
+				</positions>
+				<stuff>BlocksLimestone</stuff>
+			</Column>
+			<Shelf>
+				<positions>
+					<li>(6, 0, 20)</li>
+					<li>(9, 0, 19)</li>
+					<li>(12, 0, 19)</li>
+					<li>(19, 0, 20)</li>
+				</positions>
+				<relativeRotation>Opposite</relativeRotation>
+				<stuff>Steel</stuff>
+			</Shelf>
+			<Shelf>
+				<positions>
+					<li>(1, 0, 17)</li>
+					<li>(8, 0, 17)</li>
+				</positions>
+				<relativeRotation>Clockwise</relativeRotation>
+				<stuff>Steel</stuff>
+			</Shelf>
+			<Shelf>
+				<position>(12, 0, 16)</position>
+				<relativeRotation>Counterclockwise</relativeRotation>
+				<stuff>Steel</stuff>
+			</Shelf>
+			<TableButcher>
+				<position>(14, 0, 17)</position>
+				<relativeRotation>Counterclockwise</relativeRotation>
+				<stuff>Steel</stuff>
+			</TableButcher>
+			<DiningChair>
+				<positions>
+					<li>(3, 0, 10)</li>
+					<li>(3, 0, 7)</li>
+					<li>(3, 0, 4)</li>
+					<li>(10, 0, 4)</li>
+					<li>(10, 0, 7)</li>
+					<li>(22, 0, 13)</li>
+					<li>(23, 0, 13)</li>
+				</positions>
+				<stuff>Steel</stuff>
+				<quality>Normal</quality>
+			</DiningChair>
+			<DiningChair>
+				<positions>
+					<li>(12, 0, 14)</li>
+					<li>(13, 0, 14)</li>
+					<li>(20, 0, 14)</li>
+					<li>(21, 0, 14)</li>
+				</positions>
+				<relativeRotation>Opposite</relativeRotation>
+				<stuff>Steel</stuff>
+				<quality>Normal</quality>
+			</DiningChair>
+			<Table1x2c>
+				<position>(18, 0, 17)</position>
+				<stuff>Steel</stuff>
+				<quality>Normal</quality>
+			</Table1x2c>
+			<Filth_Dirt>
+				<positions>
+					<li>(16, 0, 14)</li>
+					<li>(25, 0, 14)</li>
+					<li>(28, 0, 13)</li>
+					<li>(11, 0, 16)</li>
+					<li>(32, 0, 18)</li>
+					<li>(10, 0, 17)</li>
+				</positions>
+			</Filth_Dirt>
+			<Filth_ScatteredDocuments>
+				<position>(15, 0, 10)</position>
+			</Filth_ScatteredDocuments>
+			<Plant_TreeOak>
+				<positions>
+					<li>(22, 0, 10)</li>
+					<li>(25, 0, 4)</li>
+					<li>(20, 0, 0)</li>
+					<li>(0, 0, 3)</li>
+				</positions>
+			</Plant_TreeOak>
+			<Plant_Daylily>
+				<positions>
+					<li>(23, 0, 5)</li>
+					<li>(25, 0, 10)</li>
+					<li>(5, 0, 1)</li>
+					<li>(7, 0, 1)</li>
+					<li>(19, 0, 4)</li>
+				</positions>
+			</Plant_Daylily>
+			<Plant_Rose>
+				<positions>
+					<li>(24, 0, 9)</li>
+					<li>(22, 0, 5)</li>
+					<li>(4, 0, 1)</li>
+					<li>(8, 0, 1)</li>
+					<li>(24, 0, 11)</li>
+					<li>(13, 0, 4)</li>
+				</positions>
+			</Plant_Rose>
+			<Plant_Bush>
+				<positions>
+					<li>(3, 0, 1)</li>
+					<li>(6, 0, 1)</li>
+					<li>(9, 0, 1)</li>
+					<li>(12, 0, 3)</li>
+					<li>(0, 0, 9)</li>
+					<li>(0, 0, 6)</li>
+					<li>(13, 0, 5)</li>
+					<li>(19, 0, 5)</li>
+					<li>(25, 0, 11)</li>
+					<li>(22, 0, 2)</li>
+				</positions>
+			</Plant_Bush>
+			<Plant_TreePoplar>
+				<positions>
+					<li>(8, 0, 22)</li>
+					<li>(11, 0, 21)</li>
+				</positions>
+			</Plant_TreePoplar>
+			<Plant_TallGrass>
+				<positions>
+					<li>(21, 0, 5)</li>
+					<li>(13, 0, 2)</li>
+					<li>(20, 0, 1)</li>
+					<li>(2, 0, 1)</li>
+				</positions>
+			</Plant_TallGrass>
+			<Plant_Dandelion>
+				<positions>
+					<li>(23, 0, 9)</li>
+					<li>(19, 0, 1)</li>
+				</positions>
+			</Plant_Dandelion>
+		</things>
+		<terrain>
+			<BrokenAsphalt>
+				<rects>
+					<li>(30,14,34,16)</li>
+				</rects>
+			</BrokenAsphalt>
+			<CarpetBlueSubtle>
+				<rects>
+					<li>(16,6,16,11)</li>
+					<li>(31,9,32,10)</li>
+					<li>(23,17,26,20)</li>
+				</rects>
+			</CarpetBlueSubtle>
+			<CarpetBurgundy>
+				<rects>
+					<li>(31,1,32,2)</li>
+				</rects>
+			</CarpetBurgundy>
+			<CarpetSage>
+				<rects>
+					<li>(31,5,32,6)</li>
+				</rects>
+			</CarpetSage>
+			<Concrete>
+				<rects>
+					<li>(4,4,4,4)</li>
+					<li>(7,6,7,6)</li>
+					<li>(27,8,28,8)</li>
+					<li>(20,13,20,13)</li>
+					<li>(8,14,9,14)</li>
+					<li>(8,16,12,19)</li>
+					<li>(31,18,33,20)</li>
+					<li>(18,19,18,19)</li>
+				</rects>
+			</Concrete>
+			<FlagstoneLimestone>
+				<rects>
+					<li>(15,0,17,4)</li>
+					<li>(18,3,21,3)</li>
+					<li>(21,4,21,4)</li>
+					<li>(21,6,21,7)</li>
+					<li>(22,7,25,7)</li>
+				</rects>
+			</FlagstoneLimestone>
+			<Soil>
+				<rects>
+					<li>(20,0,20,1)</li>
+					<li>(2,1,9,1)</li>
+					<li>(19,1,19,1)</li>
+					<li>(13,2,13,2)</li>
+					<li>(22,2,22,6)</li>
+					<li>(0,3,0,3)</li>
+					<li>(12,3,12,3)</li>
+					<li>(23,3,25,6)</li>
+					<li>(13,4,13,5)</li>
+					<li>(19,4,19,5)</li>
+					<li>(21,5,21,5)</li>
+					<li>(0,6,0,6)</li>
+					<li>(21,8,25,11)</li>
+					<li>(0,9,0,9)</li>
+					<li>(11,21,11,21)</li>
+					<li>(8,22,8,22)</li>
+				</rects>
+			</Soil>
+			<SterileTile>
+				<rects>
+					<li>(1,16,6,18)</li>
+					<li>(2,19,6,19)</li>
+					<li>(3,20,6,20)</li>
+				</rects>
+			</SterileTile>
+			<TileLimestone>
+				<rects>
+					<li>(27,2,28,7)</li>
+					<li>(4,3,9,3)</li>
+					<li>(3,4,3,11)</li>
+					<li>(5,4,10,5)</li>
+					<li>(2,5,2,11)</li>
+					<li>(4,5,4,11)</li>
+					<li>(11,5,11,11)</li>
+					<li>(16,5,16,5)</li>
+					<li>(5,6,6,11)</li>
+					<li>(8,6,10,11)</li>
+					<li>(7,7,7,11)</li>
+					<li>(26,7,26,7)</li>
+					<li>(12,9,12,9)</li>
+					<li>(27,9,28,14)</li>
+					<li>(6,12,6,14)</li>
+					<li>(16,12,16,20)</li>
+					<li>(1,13,5,14)</li>
+					<li>(7,13,15,13)</li>
+					<li>(17,13,19,14)</li>
+					<li>(21,13,26,14)</li>
+					<li>(7,14,7,14)</li>
+					<li>(10,14,15,14)</li>
+					<li>(20,14,20,14)</li>
+					<li>(29,14,29,14)</li>
+					<li>(4,15,4,15)</li>
+					<li>(10,15,10,15)</li>
+					<li>(24,15,24,15)</li>
+					<li>(14,16,15,20)</li>
+					<li>(17,16,19,18)</li>
+					<li>(32,17,32,17)</li>
+					<li>(17,19,17,20)</li>
+					<li>(19,19,19,20)</li>
+					<li>(18,20,18,20)</li>
+				</rects>
+			</TileLimestone>
+			<WoodPlankFloor>
+				<rects>
+					<li>(30,1,30,3)</li>
+					<li>(29,2,29,2)</li>
+					<li>(33,2,33,3)</li>
+					<li>(31,3,32,3)</li>
+					<li>(30,5,30,7)</li>
+					<li>(33,5,33,7)</li>
+					<li>(15,6,15,11)</li>
+					<li>(17,6,17,11)</li>
+					<li>(29,6,29,6)</li>
+					<li>(14,7,14,11)</li>
+					<li>(18,7,18,11)</li>
+					<li>(31,7,32,7)</li>
+					<li>(13,8,13,11)</li>
+					<li>(19,8,19,11)</li>
+					<li>(30,9,30,11)</li>
+					<li>(33,9,33,11)</li>
+					<li>(29,10,29,10)</li>
+					<li>(31,11,32,11)</li>
+					<li>(21,16,28,16)</li>
+					<li>(21,17,22,19)</li>
+					<li>(27,17,28,19)</li>
+					<li>(22,20,22,20)</li>
+					<li>(27,20,27,20)</li>
+					<li>(23,21,26,21)</li>
+				</rects>
+			</WoodPlankFloor>
+		</terrain>
+	</PrefabDef>
+</Defs>

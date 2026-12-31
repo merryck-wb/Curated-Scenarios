@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<PawnKindDef>
+		<defName>CS_Cryptowarrior</defName>
+		<label>cryptowarrior</label>
+		<race>Human</race>
+		<defaultFactionDef>CS_CryptowarriorFleet</defaultFactionDef>
+		<combatPower>150</combatPower>
+		<minGenerationAge>25</minGenerationAge>
+		<maxGenerationAge>50</maxGenerationAge>
+		<chronologicalAgeRange>300~900</chronologicalAgeRange>
+		<nameMaker>CS_NamerCryptowarriorMale</nameMaker>
+		<nameMakerFemale>CS_NamerCryptowarriorFemale</nameMakerFemale>
+		<backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<itemQuality>Normal</itemQuality>
+		<forceNormalGearQuality>true</forceNormalGearQuality>
+		<apparelMoney>0</apparelMoney>
+		<apparelRequired>
+			<li>Apparel_BasicShirt</li>
+			<li>Apparel_Pants</li>
+		</apparelRequired>
+		<apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+		<apparelIgnorePollution>true</apparelIgnorePollution>
+		<weaponMoney>99999</weaponMoney>
+		<weaponTags>
+			<li>Cryptoaxe</li>
+		</weaponTags>
+		<techHediffsMoney>0</techHediffsMoney>
+		<techHediffsChance>0</techHediffsChance>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>16~26</initialResistanceRange>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>CS_Cryptowarrior</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>
+	</PawnKindDef>
+</Defs>

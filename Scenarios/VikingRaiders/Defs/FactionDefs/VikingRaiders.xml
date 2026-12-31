@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FactionDef ParentName="PlayerFactionBase">
+		<defName>CS_VikingRaiders</defName>
+		<label>New Clan</label>
+		<description>A small clan of raiders who came for loot and stayed.</description>
+		<isPlayer>true</isPlayer>
+		<categoryTag>Tribal</categoryTag>
+		<basicMemberKind>VFEM2_Peasant</basicMemberKind>
+		<pawnSingular>nordsman</pawnSingular>
+		<pawnsPlural>nordspeople</pawnsPlural>
+		<techLevel>Medieval</techLevel>
+		<factionNameMaker>VFEM2_NamerFactionViking</factionNameMaker>
+		<settlementNameMaker>VFEM2_NamerSettlementViking</settlementNameMaker>
+		<allowedCultures>
+			<li>VFEM2_Vikings</li>
+		</allowedCultures>
+		<disallowedMemes>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Transhumanist</li>
+		</disallowedMemes>
+		<disallowedPrecepts>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Nudity_Male_CoveringAnythingButGroinDisapproved</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Nudity_Female_CoveringAnythingButGroinDisapproved</li>
+		</disallowedPrecepts>
+		<backstoryFilters>
+			<li>
+				<categories>
+					<li>MedievalCommon</li>
+				</categories>
+			</li>
+		</backstoryFilters>
+		<factionIconPath>CS_VikingRaiders_Map</factionIconPath>
+		<forageabilityFactor>1.7</forageabilityFactor>
+		<startingResearchTags>
+			<li>TribalStart</li>
+		</startingResearchTags>
+		<startingTechprintsResearchTags>
+			<li>TribalStart</li>
+			<li>TribalStartTechprints</li>
+		</startingTechprintsResearchTags>
+		<apparelStuffFilter>
+			<thingDefs>
+				<li>Leather_Plain</li>
+				<li>Leather_Wolf</li>
+				<li>Leather_Bear</li>
+				<li>Leather_Fox</li>
+				<li>Leather_Panthera</li>
+			</thingDefs>
+		</apparelStuffFilter>
+	</FactionDef>
+</Defs>

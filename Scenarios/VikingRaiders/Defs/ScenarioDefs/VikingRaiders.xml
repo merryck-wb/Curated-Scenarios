@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>CS_VikingRaiders</defName>
+		<label>Viking Raiders</label>
+		<description>The rocky land where your clan lives has never been good for farming, so most of what you own was taken from someone else. The five of you have found a keep in richer country, with full storerooms and only a small garrison to guard them. The soil is good here, and none of you are in any hurry to go home. The kingdom that built the keep will want it back.\n\nNote: Since you start by attacking an enemy keep, this is a difficult scenario.</description>
+		<modExtensions>
+			<li Class="ProgressionScenarios.ScenarioExtension" MayRequire="ferny.ProgressionScenarios">
+				<iconPath>CS_VikingRaiders</iconPath>
+			</li>
+		</modExtensions>
+		<scenario>
+			<summary>Five raiders attack a keep in a richer land.</summary>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>CS_VikingRaiders</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>The rocky land where your clan lives has never been good for farming, so most of what you own was taken from someone else. The five of you have found a keep in richer country, with full storerooms and only a small garrison to guard them.\n\nThe soil is good here, and none of you are in any hurry to go home. The kingdom that built the keep will want it back.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+					<def>CS_ConfigurePawnsKindDefs</def>
+					<pawnChoiceCount>8</pawnChoiceCount>
+					<leftBehindPawnKind>CS_VikingRaider</leftBehindPawnKind>
+					<kindCounts>
+						<li>
+							<kindDef>CS_VikingRaider</kindDef>
+							<count>3</count>
+						</li>
+						<li>
+							<kindDef>CS_VikingAxeman</kindDef>
+							<count>1</count>
+						</li>
+						<li>
+							<kindDef>CS_VikingBowman</kindDef>
+							<count>1</count>
+						</li>
+					</kindCounts>
+				</li>
+				<li Class="CS.VikingRaiders.ScenPart_EnemyKeep">
+					<def>CS_EnemyKeep</def>
+					<visible>false</visible>
+					<keepTag>VFEM2_Keep</keepTag>
+					<owners>
+						<li>VFEM2_KingdomRough</li>
+						<li>VFEM2_KingdomSavage</li>
+						<li>VFEM2_KingdomCivil</li>
+					</owners>
+					<garrison>
+						<li>
+							<kindDef>VFEM2_Lord</kindDef>
+							<count>1</count>
+						</li>
+						<li>
+							<kindDef>VFEM2_Knight</kindDef>
+							<count>1</count>
+						</li>
+						<li>
+							<kindDef>VFEM2_Militia</kindDef>
+							<count>3</count>
+						</li>
+						<li>
+							<kindDef>VFEM2_Archer</kindDef>
+							<count>2</count>
+						</li>
+					</garrison>
+					<loot>
+						<Silver>600</Silver>
+						<Cloth>200</Cloth>
+						<RawCorn>150</RawCorn>
+						<RawPotatoes>150</RawPotatoes>
+						<VFEM2_Wine>20</VFEM2_Wine>
+						<MeleeWeapon_LongSword>1</MeleeWeapon_LongSword>
+						<VFEM2_MeleeWeapon_Halberd>1</VFEM2_MeleeWeapon_Halberd>
+						<VFEM2_Arbalest>1</VFEM2_Arbalest>
+					</loot>
+					<startDistance>30~50</startDistance>
+					<defendDays>3~3</defendDays>
+					<retakeIncident>CS_RetakeKeep</retakeIncident>
+					<retakeDays>9~11</retakeDays>
+					<retakePoints>350</retakePoints>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>Standing</method>
+					<visible>false</visible>
+				</li>
+				<li Class="ScenPart_StartingAnimal">
+					<def>StartingAnimal</def>
+					<animalKind>Horse</animalKind>
+					<count>2</count>
+					<bondToRandomPlayerPawnChance>0</bondToRandomPlayerPawnChance>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Pemmican</thingDef>
+					<count>200</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineHerbal</thingDef>
+					<count>10</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>VFEM2_Mead</thingDef>
+					<count>15</count>
+				</li>
+				<li Class="RandomVegetables.ScenPart_RandomSeedBundles" MayRequire="ferny.progressionagriculture">
+					<def>RandomSeedBundles</def>
+					<_itemCount>1</_itemCount>
+				</li>
+				<li Class="UIRethemed.LoadingScreen.ScenPart_LoadingBackground" MayRequire="LazyFridayStudio.UIRethemed.LoadingScreen">
+					<def>UIRethemedLoadingScreen_Background</def>
+					<background>Neolithic</background>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+</Defs>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenPartDef>
+		<defName>CS_ConfigureSurvivor</defName>
+		<label>starting survivor</label>
+		<scenPartClass>CS.MoonlitExile.ScenPart_ConfigureSurvivor</scenPartClass>
+		<pageClass>Page_ConfigureStartingPawns</pageClass>
+		<summaryPriority>500</summaryPriority>
+		<category>Fixed</category>
+	</ScenPartDef>
+	<ScenPartDef>
+		<defName>CS_WerewolfHunts</defName>
+		<label>werewolf hunts</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.MoonlitExile.ScenPart_WerewolfHunts</scenPartClass>
+	</ScenPartDef>
+</Defs>

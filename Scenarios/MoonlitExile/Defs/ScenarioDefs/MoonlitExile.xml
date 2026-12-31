@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>CS_MoonlitExile</defName>
+		<label>Moonlit Exile</label>
+		<description>Your pack lived in the hills above a few small villages, and for a long time nobody bothered you. Then livestock started going missing. The villagers blamed your pack and hired hunters to wipe it out. You were the only one who got away. Now you have found a quiet place to settle and rebuild, though the hunters are still on your trail.\n\nNote: Since you start alone and werewolf hunters will keep coming after you, this is a difficult scenario.</description>
+		<modExtensions>
+			<li Class="ProgressionScenarios.ScenarioExtension" MayRequire="ferny.ProgressionScenarios">
+				<iconPath>CS_MoonlitExile</iconPath>
+			</li>
+		</modExtensions>
+		<scenario>
+			<summary>The last lycan of a pack tries to start over with werewolf hunters on their trail.</summary>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>CS_MoonlitExile</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>Your pack lived in the hills above a few small villages, and for a long time nobody bothered you. Then livestock started going missing. The villagers blamed your pack and hired hunters to wipe it out. You were the only one who got away.\n\nNow you have found a quiet place to settle and rebuild, though the hunters are still on your trail.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+				<li Class="CS.MoonlitExile.ScenPart_ConfigureSurvivor">
+					<def>CS_ConfigureSurvivor</def>
+					<pawnChoiceCount>3</pawnChoiceCount>
+					<kindCounts>
+						<li>
+							<kindDef>CS_Survivor</kindDef>
+							<count>1</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+					</kindCounts>
+				</li>
+				<li Class="ScenPart_SetNeedLevel">
+					<def>SetNeedLevel</def>
+					<visible>false</visible>
+					<context>PlayerStarter</context>
+					<chance>1</chance>
+					<need>Rest</need>
+					<levelRange>0.2~0.35</levelRange>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>Standing</method>
+					<visible>false</visible>
+				</li>
+				<li Class="CS.MoonlitExile.ScenPart_WerewolfHunts">
+					<def>CS_WerewolfHunts</def>
+					<visible>false</visible>
+					<incident>CS_WerewolfHunt</incident>
+					<keepName>Hunters' Keep</keepName>
+					<keepDistance>10~20</keepDistance>
+					<firstHuntDays>7~9</firstHuntDays>
+					<huntIntervalDays>15~20</huntIntervalDays>
+					<firstHuntPoints>50</firstHuntPoints>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Pemmican</thingDef>
+					<count>100</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineHerbal</thingDef>
+					<count>5</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Bedroll</thingDef>
+					<stuff>Cloth</stuff>
+					<count>1</count>
+				</li>
+				<li Class="RandomVegetables.ScenPart_RandomSeedBundles" MayRequire="ferny.progressionagriculture">
+					<def>RandomSeedBundles</def>
+					<_itemCount>1</_itemCount>
+				</li>
+				<li Class="UIRethemed.LoadingScreen.ScenPart_LoadingBackground" MayRequire="LazyFridayStudio.UIRethemed.LoadingScreen">
+					<def>UIRethemedLoadingScreen_Background</def>
+					<background>Neolithic</background>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+</Defs>

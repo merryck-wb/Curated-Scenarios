@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword"]/weaponTags</xpath>
+		<value>
+			<li>CS_Shortsword</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Vanilla Apparel Expanded</li>
+		</mods>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/PawnKindDef[defName="CS_DisgracedKnight"]/apparelRequired/li[text()="Apparel_BasicShirt"]</xpath>
+			<value>
+				<li>VAE_Apparel_Tunic</li>
+			</value>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/FactionDef[defName="Empire"]/permanentEnemyToEveryoneExcept</xpath>
+			<value>
+				<li>CS_KnightsCamp</li>
+			</value>
+		</match>
+	</Operation>
+</Patch>

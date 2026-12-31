@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenPartDef>
+		<defName>CS_ConfigureFamily</defName>
+		<label>starting family</label>
+		<scenPartClass>CS.Homestead.ScenPart_ConfigureFamily</scenPartClass>
+		<pageClass>Page_ConfigureStartingPawns</pageClass>
+		<summaryPriority>500</summaryPriority>
+		<category>Fixed</category>
+	</ScenPartDef>
+	<ScenPartDef>
+		<defName>CS_StartingLivestock</defName>
+		<label>starting livestock</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.Homestead.ScenPart_StartingLivestock</scenPartClass>
+	</ScenPartDef>
+</Defs>

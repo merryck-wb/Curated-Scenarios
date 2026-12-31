@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>CS_Common</AssemblyName>
+    <RootNamespace>CS.Common</RootNamespace>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GameDir>..\..\..\..\</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(GameDir)UnityStubs.dll" Private="false" />
+    <Reference Include="$(GameDir)Waylith.dll" Private="false" />
+  </ItemGroup>
+</Project>

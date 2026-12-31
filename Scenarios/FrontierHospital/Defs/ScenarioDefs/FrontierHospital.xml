@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>CS_FrontierHospital</defName>
+		<label>Frontier Hospital</label>
+		<description>This hospital was built to treat every nearby settlement. When the company backing it went broke, most of the staff walked out. The three of you stayed to keep the doors open. The generator still runs, but medicine is running low and the paychecks stopped months ago. You'll have to start charging your patients.\n\nNote: Patients only arrive once you open the hospital in the Patients tab.</description>
+		<modExtensions>
+			<li Class="ProgressionScenarios.ScenarioExtension" MayRequire="ferny.ProgressionScenarios">
+				<iconPath>CS_FrontierHospital</iconPath>
+			</li>
+		</modExtensions>
+		<scenario>
+			<summary>Three workers try to keep a frontier hospital open.</summary>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>CS_FrontierHospital</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>This hospital was built to treat every nearby settlement. When the company backing it went broke, most of the staff walked out. The three of you stayed to keep the doors open.\n\nThe generator still runs, but medicine is running low and the paychecks stopped months ago. You'll have to start charging your patients.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+					<def>CS_ConfigurePawnsKindDefs</def>
+					<pawnChoiceCount>8</pawnChoiceCount>
+					<leftBehindPawnKind>CS_HospitalStaff</leftBehindPawnKind>
+					<kindCounts>
+						<li>
+							<kindDef>CS_HospitalStaff</kindDef>
+							<count>3</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+					</kindCounts>
+				</li>
+				<li Class="CS.Common.ScenPart_StartingPrefab">
+					<def>CS_StartingPrefab</def>
+					<prefab>CS_FrontierHospital</prefab>
+					<structureLabel>a hospital</structureLabel>
+					<startCell>(16, 0, 9)</startCell>
+					<fueled>true</fueled>
+					<homeArea>true</homeArea>
+					<frontSpace>8</frontSpace>
+				</li>
+				<li Class="CS.Common.ScenPart_RoadPastStructure">
+					<def>CS_RoadPastStructure</def>
+					<road>AncientAsphaltRoad</road>
+					<roadRow>-5</roadRow>
+					<path>(15,-3,17,-1)</path>
+					<pathTerrain>BrokenAsphalt</pathTerrain>
+				</li>
+				<li Class="CS.FrontierHospital.ScenPart_SurgeryBed">
+					<def>CS_SurgeryBed</def>
+					<cell>(4, 0, 19)</cell>
+				</li>
+				<li Class="VEF.Factions.ScenPart_ForcedFactionGoodwill" MayRequire="OskarPotocki.VanillaFactionsExpanded.Core">
+					<def>VFEC_ForcedFactionGoodwill</def>
+					<factionDef>OutlanderCivil</factionDef>
+					<affectStartingGoodwill>true</affectStartingGoodwill>
+					<startingGoodwillRange>20~20</startingGoodwillRange>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>Standing</method>
+					<visible>false</visible>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Healroot_SeedBundle</thingDef>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Cotton_SeedBundle</thingDef>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Psychoid_SeedBundle</thingDef>
+				</li>
+				<li Class="RandomVegetables.ScenPart_RandomSeedBundles" MayRequire="ferny.progressionagriculture">
+					<def>RandomSeedBundles</def>
+					<_itemCount>2</_itemCount>
+				</li>
+				<li Class="UIRethemed.LoadingScreen.ScenPart_LoadingBackground" MayRequire="LazyFridayStudio.UIRethemed.LoadingScreen">
+					<def>UIRethemedLoadingScreen_Background</def>
+					<background>Neolithic</background>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+</Defs>

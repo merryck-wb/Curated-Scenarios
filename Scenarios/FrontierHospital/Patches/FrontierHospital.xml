@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Vanilla Apparel Expanded</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/PawnKindDef[defName="CS_HospitalStaff"]/apparelRequired</xpath>
+					<value>
+						<apparelRequired>
+							<li>VAE_Apparel_DoctorScrubs</li>
+						</apparelRequired>
+						<specificApparelRequirements>
+							<li>
+								<alternateTagChoices>
+									<li>
+										<tag>CS_Doctor</tag>
+										<chance>0.4</chance>
+									</li>
+								</alternateTagChoices>
+							</li>
+						</specificApparelRequirements>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="VAE_Apparel_LabCoat"]/apparel/tags</xpath>
+					<value>
+						<li>CS_Doctor</li>
+					</value>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Vanilla Furniture Expanded - Medical Module</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/PrefabDef[defName="CS_FrontierHospital"]/things/HospitalBed[position="(4, 0, 19)"]</xpath>
+					<value>
+						<Bed_OperatingTable>
+							<position>(4, 0, 19)</position>
+							<relativeRotation>Opposite</relativeRotation>
+							<stuff>Steel</stuff>
+							<quality>Normal</quality>
+						</Bed_OperatingTable>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/PrefabDef[defName="CS_FrontierHospital"]/things</xpath>
+					<value>
+						<Facility_IVDrip>
+							<positions>
+								<li>(2, 0, 7)</li>
+								<li>(2, 0, 6)</li>
+								<li>(11, 0, 10)</li>
+								<li>(11, 0, 6)</li>
+								<li>(5, 0, 19)</li>
+							</positions>
+						</Facility_IVDrip>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/PrefabDef[defName="CS_FrontierHospital"]/things/Wall[rects/li="(0,15,3,15)"]</xpath>
+					<value>
+						<VFEM_Wall_Sterile>
+							<rects>
+								<li>(0,15,3,15)</li>
+								<li>(5,15,7,15)</li>
+								<li>(0,16,0,19)</li>
+								<li>(7,16,7,21)</li>
+								<li>(1,19,1,20)</li>
+								<li>(2,20,2,21)</li>
+								<li>(3,21,6,21)</li>
+							</rects>
+						</VFEM_Wall_Sterile>
+					</value>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Vanilla Quests Expanded - Ancients</li>
+		</mods>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/PrefabDef[defName="CS_FrontierHospital"]/things</xpath>
+			<value>
+				<VQEA_AncientMedicalPartition>
+					<positions>
+						<li>(3, 0, 9)</li>
+						<li>(3, 0, 6)</li>
+						<li>(10, 0, 10)</li>
+						<li>(10, 0, 6)</li>
+					</positions>
+					<relativeRotation>Opposite</relativeRotation>
+				</VQEA_AncientMedicalPartition>
+				<VQEA_RustedWheeledTray>
+					<position>(7, 0, 8)</position>
+				</VQEA_RustedWheeledTray>
+				<VQEA_AncientWaterCooler>
+					<position>(17, 0, 11)</position>
+					<relativeRotation>Opposite</relativeRotation>
+				</VQEA_AncientWaterCooler>
+				<VQEA_WarpedMopBucket>
+					<position>(25, 0, 13)</position>
+				</VQEA_WarpedMopBucket>
+			</value>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>ReBuild: Doors and Corners</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/PrefabDef[defName="CS_FrontierHospital"]/things/Wall[rects/li="(5,2,8,2)"]</xpath>
+					<value>
+						<RB_GlassWall>
+							<rects>
+								<li>(5,2,8,2)</li>
+								<li>(26,4,26,6)</li>
+								<li>(14,5,14,5)</li>
+								<li>(18,5,18,5)</li>
+								<li>(26,8,26,10)</li>
+								<li>(20,9,20,11)</li>
+								<li>(22,12,24,12)</li>
+							</rects>
+							<stuff>Steel</stuff>
+						</RB_GlassWall>
+					</value>
+				</li>
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/ThingDef[defName="WallLamp"]/stuffCategories</xpath>
+					<match Class="PatchOperationAdd">
+						<xpath>Defs/PrefabDef[defName="CS_FrontierHospital"]/things/WallLamp</xpath>
+						<value>
+							<stuff>Steel</stuff>
+						</value>
+					</match>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/FactionDef[defName="Empire"]/permanentEnemyToEveryoneExcept</xpath>
+			<value>
+				<li>CS_FrontierHospital</li>
+			</value>
+		</match>
+	</Operation>
+</Patch>

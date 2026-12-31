@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<RulePackDef>
+		<defName>CS_NamerCryptowarriorMale</defName>
+		<include>
+			<li>VQE_HeroMaleNames</li>
+			<li>VQE_HeroLastNames</li>
+		</include>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->[r_first_name] [r_last_name]</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+	<RulePackDef>
+		<defName>CS_NamerCryptowarriorFemale</defName>
+		<include>
+			<li>VQE_HeroFemaleNames</li>
+			<li>VQE_HeroLastNames</li>
+		</include>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->[r_first_name] [r_last_name]</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+</Defs>

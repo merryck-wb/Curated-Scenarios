@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Vanilla Apparel Expanded</li>
+		</mods>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/PawnKindDef[defName="CS_HomesteadFather"]/apparelRequired</xpath>
+			<value>
+				<apparelRequired>
+					<li>VAE_Apparel_FleeceShirt</li>
+					<li>Apparel_Pants</li>
+					<li>VAE_Apparel_Overalls</li>
+					<li>Apparel_CowboyHat</li>
+				</apparelRequired>
+				<specificApparelRequirements>
+					<li>
+						<apparelDef>VAE_Apparel_Overalls</apparelDef>
+						<color>(0.38,0.45,0.6)</color>
+					</li>
+				</specificApparelRequirements>
+			</value>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/FactionDef[defName="Empire"]/permanentEnemyToEveryoneExcept</xpath>
+			<value>
+				<li>CS_Homestead</li>
+			</value>
+		</match>
+	</Operation>
+</Patch>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<PawnKindDef>
+		<defName>CS_DisgracedKnight</defName>
+		<label>disgraced knight</label>
+		<race>Human</race>
+		<defaultFactionDef>CS_KnightsCamp</defaultFactionDef>
+		<combatPower>100</combatPower>
+		<minGenerationAge>25</minGenerationAge>
+		<maxGenerationAge>50</maxGenerationAge>
+		<backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<itemQuality>Poor</itemQuality>
+		<apparelMoney>0</apparelMoney>
+		<apparelRequired>
+			<li>Apparel_BasicShirt</li>
+			<li>Apparel_Pants</li>
+			<li>VFEM2_Apparel_PlateArmorHeavy</li>
+			<li>VFEM2_Apparel_PlateHelmetHeavy</li>
+			<li>VFEM2_Shield_Heater</li>
+		</apparelRequired>
+		<apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+		<apparelIgnorePollution>true</apparelIgnorePollution>
+		<weaponMoney>5000</weaponMoney>
+		<weaponTags>
+			<li>CS_Shortsword</li>
+		</weaponTags>
+		<weaponStuffOverride>Steel</weaponStuffOverride>
+		<techHediffsMoney>0</techHediffsMoney>
+		<techHediffsChance>0</techHediffsChance>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>16~26</initialResistanceRange>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MedievalCommon</li>
+					<li>MedievalHigh</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>
+	</PawnKindDef>
+</Defs>

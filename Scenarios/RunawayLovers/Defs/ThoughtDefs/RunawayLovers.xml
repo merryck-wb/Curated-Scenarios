@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThoughtDef>
+		<defName>CS_RanAwayWithMe</defName>
+		<thoughtClass>Thought_MemorySocial</thoughtClass>
+		<durationDays>40</durationDays>
+		<stackLimit>1</stackLimit>
+		<stages>
+			<li>
+				<label>ran away with me</label>
+				<baseOpinionOffset>60</baseOpinionOffset>
+			</li>
+		</stages>
+	</ThoughtDef>
+</Defs>

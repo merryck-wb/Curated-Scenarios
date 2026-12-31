@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenPartDef>
+		<defName>CS_StartingArmor</defName>
+		<label>starting armor</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.AwakenedCryptowarrior.ScenPart_StartingArmor</scenPartClass>
+	</ScenPartDef>
+	<ScenPartDef>
+		<defName>CS_FrozenCrypt</defName>
+		<label>frozen crypt</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.AwakenedCryptowarrior.ScenPart_FrozenCrypt</scenPartClass>
+	</ScenPartDef>
+</Defs>

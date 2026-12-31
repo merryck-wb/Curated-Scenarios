@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>CS_VoidHunt</defName>
+		<label>Void Hunt</label>
+		<description>A dreamseer has perceived a presence beyond the veil, full of rage and hate, reaching out through a fallen monolith on a distant rimworld. The three of you were sent through the nexus to hunt it down. Your hunt begins at a lost settlement infested with fleshbeasts, its walls and floors grown over with twisted flesh. Beneath it, something has sensed your arrival.\n\nNote: Since you'll face fleshbeasts from the very start, this is a difficult scenario.</description>
+		<modExtensions>
+			<li Class="ProgressionScenarios.ScenarioExtension" MayRequire="ferny.ProgressionScenarios">
+				<iconPath>CS_VoidHunt</iconPath>
+			</li>
+		</modExtensions>
+		<scenario>
+			<summary>Three archons begin their hunt for an ancient monolith.</summary>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>CS_VoidHunters</factionDef>
+			</playerFaction>
+			<standardAnomalyPlaystyleOnly>true</standardAnomalyPlaystyleOnly>
+			<parts>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>A dreamseer has perceived a presence beyond the veil, full of rage and hate, reaching out through a fallen monolith on a distant rimworld. The three of you were sent through the nexus to hunt it down.\n\nYour hunt begins at a lost settlement infested with fleshbeasts, its walls and floors grown over with twisted flesh. Beneath it, something has sensed your arrival.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_Xenotypes">
+					<def>ConfigurePawnsXenotypes</def>
+					<pawnChoiceCount>3</pawnChoiceCount>
+					<customSummary>Start with three archons.</customSummary>
+					<overrideKinds>
+						<li>
+							<xenotype>VRE_Archon</xenotype>
+							<pawnKind>CS_VoidHunter</pawnKind>
+						</li>
+					</overrideKinds>
+					<xenotypeCounts>
+						<li>
+							<xenotype>VRE_Archon</xenotype>
+							<count>3</count>
+							<description>archon</description>
+							<allowedDevelopmentalStages>Adult</allowedDevelopmentalStages>
+						</li>
+					</xenotypeCounts>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>Standing</method>
+					<visible>false</visible>
+				</li>
+				<li Class="CS.VoidHunt.ScenPart_StartingMap">
+					<def>CS_StartingMap</def>
+					<visible>false</visible>
+					<mapGenerator>CS_InfestedSettlement</mapGenerator>
+				</li>
+				<li Class="CS.VoidHunt.ScenPart_SkipFlash">
+					<def>CS_SkipFlash</def>
+					<visible>false</visible>
+					<fleck>VREA_PsycastSkipFlashGreen</fleck>
+					<sound>Psycast_Skip_Exit</sound>
+					<delayTicks>60~120</delayTicks>
+					<intervalTicks>30~90</intervalTicks>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MealSurvivalPack</thingDef>
+					<count>45</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineUltratech</thingDef>
+					<count>10</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Gold</thingDef>
+					<count>100</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Jade</thingDef>
+					<count>150</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>ComponentSpacer</thingDef>
+					<count>4</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined" MayRequire="VanillaExpanded.VPsycastsE">
+					<def>StartingThing_Defined</def>
+					<thingDef>VPE_Eltex</thingDef>
+					<count>20</count>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Healroot_SeedBundle</thingDef>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Cotton_SeedBundle</thingDef>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Psychoid_SeedBundle</thingDef>
+				</li>
+				<li Class="RandomVegetables.ScenPart_RandomSeedBundles" MayRequire="ferny.progressionagriculture">
+					<def>RandomSeedBundles</def>
+					<_itemCount>2</_itemCount>
+				</li>
+				<li Class="CS.VoidHunt.ScenPart_Infestation">
+					<def>CS_Infestation</def>
+					<visible>false</visible>
+					<roamingPoints>400</roamingPoints>
+					<attackPoints>800</attackPoints>
+					<attackDelayTicks>1000~2000</attackDelayTicks>
+					<openDelayTicks>2500~5000</openDelayTicks>
+					<attack>PitGate</attack>
+				</li>
+				<li Class="UIRethemed.LoadingScreen.ScenPart_LoadingBackground" MayRequire="LazyFridayStudio.UIRethemed.LoadingScreen">
+					<def>UIRethemedLoadingScreen_Background</def>
+					<background>Archotech</background>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+</Defs>

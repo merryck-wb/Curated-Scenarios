@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<MapGeneratorDef ParentName="Base_Player">
+		<defName>CS_InfestedSettlement</defName>
+		<label>infested settlement</label>
+		<genSteps>
+			<li>CS_LostSettlement</li>
+			<li>DistressCall_Fleshmass</li>
+			<li>DistressCall_FleshSacks</li>
+			<li>DistressCall_Fleshbulbs</li>
+			<li>DistressCall_PitBurrows</li>
+			<li>DistressCall_BurntPatches</li>
+		</genSteps>
+	</MapGeneratorDef>
+	<GenStepDef>
+		<defName>CS_LostSettlement</defName>
+		<order>400</order>
+		<genStep Class="CS.VoidHunt.GenStep_LostSettlement">
+			<count>1</count>
+			<nearMapCenter>true</nearMapCenter>
+			<generatePawns>false</generatePawns>
+			<postProcessSettlementParams>
+				<clearBuildingFaction>true</clearBuildingFaction>
+			</postProcessSettlementParams>
+		</genStep>
+	</GenStepDef>
+</Defs>

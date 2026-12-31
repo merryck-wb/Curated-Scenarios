@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenPartDef>
+		<defName>CS_EnemyKeep</defName>
+		<label>enemy keep</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.VikingRaiders.ScenPart_EnemyKeep</scenPartClass>
+	</ScenPartDef>
+</Defs>

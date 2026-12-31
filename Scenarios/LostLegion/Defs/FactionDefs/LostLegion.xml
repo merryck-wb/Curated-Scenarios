@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<FactionDef ParentName="PlayerFactionBase">
+		<defName>CS_LostLegion</defName>
+		<label>New Legion</label>
+		<description>A new legion founded by the survivors of an old one.</description>
+		<isPlayer>true</isPlayer>
+		<categoryTag>Tribal</categoryTag>
+		<basicMemberKind>VFEC_Plebeian</basicMemberKind>
+		<pawnSingular>legionnaire</pawnSingular>
+		<pawnsPlural>legionnaires</pawnsPlural>
+		<techLevel>Neolithic</techLevel>
+		<factionNameMaker>NamerFactionTribal</factionNameMaker>
+		<settlementNameMaker>VFEC_NamerSettlementClassical</settlementNameMaker>
+		<allowedCultures>
+			<li>VFEC_Roman</li>
+		</allowedCultures>
+		<disallowedMemes>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Transhumanist</li>
+		</disallowedMemes>
+		<disallowedPrecepts>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Nudity_Male_CoveringAnythingButGroinDisapproved</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Nudity_Female_CoveringAnythingButGroinDisapproved</li>
+		</disallowedPrecepts>
+		<backstoryFilters>
+			<li>
+				<categories>
+					<li>Tribal</li>
+				</categories>
+			</li>
+		</backstoryFilters>
+		<factionIconPath>CS_LostLegion_Map</factionIconPath>
+		<settlementTexturePath>World/WorldObjects/RepublicSettlement</settlementTexturePath>
+		<forageabilityFactor>1.7</forageabilityFactor>
+		<startingResearchTags>
+			<li>TribalStart</li>
+		</startingResearchTags>
+		<startingTechprintsResearchTags>
+			<li>TribalStart</li>
+			<li>TribalStartTechprints</li>
+		</startingTechprintsResearchTags>
+		<apparelStuffFilter>
+			<thingDefs>
+				<li>Cloth</li>
+				<li>Leather_Plain</li>
+				<li>Steel</li>
+			</thingDefs>
+		</apparelStuffFilter>
+		<recipePrerequisiteTags>
+			<li>Tribal</li>
+		</recipePrerequisiteTags>
+	</FactionDef>
+</Defs>

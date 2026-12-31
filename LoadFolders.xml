@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+	<v1.7>
+		<li>Common</li>
+		<li IfModActiveAll="vanillaquestsexpanded.cryptoforge">Scenarios/AwakenedCryptowarrior</li>
+		<li IfModActiveAll="vanillaracesexpanded.archon,Ludeon.RimWorld.Anomaly">Scenarios/VoidHunt</li>
+		<li IfModActiveAll="OskarPotocki.VFE.Classical">Scenarios/LostLegion</li>
+		<li IfModActiveAll="vanillaracesexpanded.lycanthrope,OskarPotocki.VFE.Medieval2">Scenarios/MoonlitExile</li>
+		<li IfModActiveAll="OskarPotocki.VFE.Medieval2">Scenarios/RunawayLovers</li>
+		<li IfModActiveAll="OskarPotocki.VFE.Medieval2">Scenarios/VikingRaiders</li>
+		<li IfModActiveAll="OskarPotocki.VFE.Medieval2">Scenarios/DisgracedKnight</li>
+		<li IfModActiveAll="Orion.Hospitality,OskarPotocki.VFE.Medieval2">Scenarios/RoadsideInn</li>
+		<li IfModActiveAll="OskarPotocki.VanillaFactionsExpanded.SettlersModule,Ludeon.RimWorld.Biotech">Scenarios/Homestead</li>
+		<li IfModActiveAll="Adamas.Hospital">Scenarios/FrontierHospital</li>
+	</v1.7>
+</loadFolders>

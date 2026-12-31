@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<BackstoryDef>
+		<defName>CS_ChildOfTheCrypt</defName>
+		<title>child of the crypt</title>
+		<titleShort>cryptborn</titleShort>
+		<description>Born in the frozen halls of a warship, [PAWN_nameDef] grew up among sleeping heroes, with frost and silence as [PAWN_possessive] only companions. While others played, [PAWN_pronoun] chipped the ice from their caskets and recited their sagas aloud. By the time [PAWN_pronoun] could walk, [PAWN_pronoun] no longer felt the cold. By the time [PAWN_pronoun] could read, [PAWN_pronoun] could swing a cryptoaxe taller than [PAWN_objective]self. Elders whispered that a casket already stood empty in the crypt, with [PAWN_possessive] name carved into the lid.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Medicine>2</Medicine>
+		</skillGains>
+		<spawnCategories>
+			<li>CS_Cryptowarrior</li>
+		</spawnCategories>
+	</BackstoryDef>
+	<BackstoryDef>
+		<defName>CS_LegendaryCryptowarrior</defName>
+		<title>legendary cryptowarrior</title>
+		<titleShort>legendary warrior</titleShort>
+		<description>[PAWN_nameDef] was woken only for the battles no one else could win. In an age when wars were fought from orbit, [PAWN_pronoun] met [PAWN_possessive] enemies face to face, with an axe that could split a centipede's plating and armor that had never been breached. Every swing left frost on the walls, and every battle added another verse to [PAWN_possessive] saga. But when the fighting ended, [PAWN_pronoun] lay down in [PAWN_possessive] casket, and no one came to wake [PAWN_objective]. Now, risen among the dead, [PAWN_pronoun] carries the weight of a forgotten war and the names of all who slept beside [PAWN_objective].</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>6</Melee>
+			<Shooting>4</Shooting>
+		</skillGains>
+		<spawnCategories>
+			<li>CS_Cryptowarrior</li>
+		</spawnCategories>
+		<bodyTypeMale>Male</bodyTypeMale>
+		<bodyTypeFemale>Female</bodyTypeFemale>
+	</BackstoryDef>
+</Defs>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword" or defName="MeleeWeapon_Axe"]/weaponTags</xpath>
+		<value>
+			<li>CS_VikingWeapon</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="VFEM2_MeleeWeapon_DaneAxe"]/weaponTags</xpath>
+		<value>
+			<li>CS_VikingAxe</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="VFEM2_Warbow"]/weaponTags</xpath>
+		<value>
+			<li>CS_VikingBow</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="VFEM2_Apparel_LeatherHelmet" or defName="VFEM2_Apparel_HeavyLeatherHelmet"]/apparel/tags</xpath>
+		<value>
+			<li>CS_VikingHelmet</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Vanilla Apparel Expanded</li>
+		</mods>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/PawnKindDef[defName="CS_VikingRaider" or defName="CS_VikingAxeman" or defName="CS_VikingBowman"]/apparelRequired/li[text()="Apparel_BasicShirt"]</xpath>
+			<value>
+				<li>VAE_Apparel_Tunic</li>
+			</value>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Royalty</li>
+		</mods>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/FactionDef[defName="Empire"]/permanentEnemyToEveryoneExcept</xpath>
+			<value>
+				<li>CS_VikingRaiders</li>
+			</value>
+		</match>
+	</Operation>
+</Patch>

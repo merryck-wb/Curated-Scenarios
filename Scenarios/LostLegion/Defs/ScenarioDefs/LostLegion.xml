@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>CS_LostLegion</defName>
+		<label>Lost Legion</label>
+		<description>Your legion marched out to fight a hostile tribe and walked into an ambush. Only four of you got away. The Western Republic values honor in battle above all else, and it has no place for legionnaires who ran. You still have your armor and weapons, but you're almost out of food. You'll have to make a home somewhere else.</description>
+		<modExtensions>
+			<li Class="ProgressionScenarios.ScenarioExtension" MayRequire="ferny.ProgressionScenarios">
+				<iconPath>CS_LostLegion</iconPath>
+			</li>
+		</modExtensions>
+		<scenario>
+			<summary>Four legionnaires look for a new home after a lost battle.</summary>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>CS_LostLegion</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>Your legion marched out to fight a hostile tribe and walked into an ambush. Only four of you got away. The Western Republic values honor in battle above all else, and it has no place for legionnaires who ran.\n\nYou still have your armor and weapons, but you're almost out of food. You'll have to make a home somewhere else.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+					<def>CS_ConfigurePawnsKindDefs</def>
+					<pawnChoiceCount>8</pawnChoiceCount>
+					<leftBehindPawnKind>CS_LostLegionnaire</leftBehindPawnKind>
+					<kindCounts>
+						<li>
+							<kindDef>CS_LostLegionnaire</kindDef>
+							<count>4</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+					</kindCounts>
+				</li>
+				<li Class="ScenPart_SetNeedLevel">
+					<def>SetNeedLevel</def>
+					<visible>false</visible>
+					<context>PlayerStarter</context>
+					<chance>1</chance>
+					<need>Food</need>
+					<levelRange>0.2~0.35</levelRange>
+				</li>
+				<li Class="ScenPart_SetNeedLevel">
+					<def>SetNeedLevel</def>
+					<visible>false</visible>
+					<context>PlayerStarter</context>
+					<chance>1</chance>
+					<need>Rest</need>
+					<levelRange>0.3~0.45</levelRange>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>Standing</method>
+					<visible>false</visible>
+				</li>
+				<li Class="VEF.Factions.ScenPart_ForcedFactionGoodwill">
+					<def>VFEC_ForcedFactionGoodwill</def>
+					<factionDef>VFEC_WesternRepublic</factionDef>
+					<affectStartingGoodwill>true</affectStartingGoodwill>
+					<startingGoodwillRange>-40~-40</startingGoodwillRange>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>VFEC_Jerky</thingDef>
+					<count>90</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineHerbal</thingDef>
+					<count>10</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>VFEC_Javelin</thingDef>
+					<count>2</count>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Healroot_SeedBundle</thingDef>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Cotton_SeedBundle</thingDef>
+				</li>
+				<li Class="RandomVegetables.ScenPart_RandomSeedBundles" MayRequire="ferny.progressionagriculture">
+					<def>RandomSeedBundles</def>
+					<_itemCount>2</_itemCount>
+				</li>
+				<li Class="UIRethemed.LoadingScreen.ScenPart_LoadingBackground" MayRequire="LazyFridayStudio.UIRethemed.LoadingScreen">
+					<def>UIRethemedLoadingScreen_Background</def>
+					<background>Neolithic</background>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+</Defs>

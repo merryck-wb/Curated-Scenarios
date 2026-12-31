@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenPartDef>
+		<defName>CS_ConfigurePawnsKindDefs</defName>
+		<label>starting people</label>
+		<scenPartClass>ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs</scenPartClass>
+		<pageClass>Page_ConfigureStartingPawns</pageClass>
+		<summaryPriority>500</summaryPriority>
+		<category>Fixed</category>
+	</ScenPartDef>
+	<ScenPartDef>
+		<defName>CS_StartingPrefab</defName>
+		<label>starting building</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.Common.ScenPart_StartingPrefab</scenPartClass>
+	</ScenPartDef>
+	<ScenPartDef>
+		<defName>CS_RoadPastStructure</defName>
+		<label>road past the starting structure</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.Common.ScenPart_RoadPastStructure</scenPartClass>
+	</ScenPartDef>
+</Defs>

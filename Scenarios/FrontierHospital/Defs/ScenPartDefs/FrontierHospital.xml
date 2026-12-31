@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenPartDef>
+		<defName>CS_SurgeryBed</defName>
+		<label>surgery bed</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.FrontierHospital.ScenPart_SurgeryBed</scenPartClass>
+	</ScenPartDef>
+</Defs>

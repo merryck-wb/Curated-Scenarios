@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<IncidentDef>
+		<defName>CS_WerewolfHunt</defName>
+		<label>werewolf hunt</label>
+		<targetTags>
+			<li>Map_PlayerHome</li>
+		</targetTags>
+		<workerClass>CS.MoonlitExile.IncidentWorker_WerewolfHunt</workerClass>
+		<baseChance>0</baseChance>
+		<category>ThreatBig</category>
+		<pointsScaleable>true</pointsScaleable>
+		<tale>Raid</tale>
+		<letterLabel>Werewolf hunters</letterLabel>
+		<letterText>A group of werewolf hunters has tracked you down.</letterText>
+		<modExtensions>
+			<li Class="CS.MoonlitExile.WerewolfHuntExtension">
+				<hunters>CS_WerewolfHunters</hunters>
+				<huntedGenes>
+					<li>VRE_Morphs_VRE_Lycan</li>
+					<li>VRE_Morphs_VRE_Wolfman</li>
+				</huntedGenes>
+				<letterTextLone>A werewolf hunter has tracked you down.</letterTextLone>
+				<letterTextKeep>More will keep coming for as long as the {0} stands. You can find it on the world map.</letterTextKeep>
+			</li>
+		</modExtensions>
+	</IncidentDef>
+</Defs>

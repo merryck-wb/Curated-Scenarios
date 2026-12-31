@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenPartDef>
+		<defName>CS_FreeProps</defName>
+		<label>free props in the starting structure</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.RoadsideInn.ScenPart_FreeProps</scenPartClass>
+	</ScenPartDef>
+</Defs>

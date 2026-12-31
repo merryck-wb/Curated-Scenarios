@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<IncidentDef>
+		<defName>CS_RetakeKeep</defName>
+		<label>retaking the keep</label>
+		<targetTags>
+			<li>Map_PlayerHome</li>
+		</targetTags>
+		<workerClass>CS.VikingRaiders.IncidentWorker_RetakeKeep</workerClass>
+		<baseChance>0</baseChance>
+		<category>ThreatBig</category>
+		<pointsScaleable>true</pointsScaleable>
+		<tale>Raid</tale>
+		<letterLabel>Keep under attack</letterLabel>
+		<letterText>Soldiers from {0} have come to take back their keep.</letterText>
+	</IncidentDef>
+</Defs>

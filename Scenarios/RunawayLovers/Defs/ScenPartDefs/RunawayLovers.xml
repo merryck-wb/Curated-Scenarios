@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenPartDef>
+		<defName>CS_ConfigureCouple</defName>
+		<label>starting couple</label>
+		<scenPartClass>CS.RunawayLovers.ScenPart_ConfigureCouple</scenPartClass>
+		<pageClass>Page_ConfigureStartingPawns</pageClass>
+		<summaryPriority>500</summaryPriority>
+		<category>Fixed</category>
+	</ScenPartDef>
+</Defs>

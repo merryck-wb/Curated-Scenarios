@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenPartDef>
+		<defName>CS_StartingMap</defName>
+		<label>starting map</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.VoidHunt.ScenPart_StartingMap</scenPartClass>
+	</ScenPartDef>
+	<ScenPartDef>
+		<defName>CS_SkipFlash</defName>
+		<label>skip flash on arrival</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.VoidHunt.ScenPart_SkipFlash</scenPartClass>
+	</ScenPartDef>
+	<ScenPartDef>
+		<defName>CS_Infestation</defName>
+		<label>fleshbeast infestation</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.VoidHunt.ScenPart_Infestation</scenPartClass>
+	</ScenPartDef>
+</Defs>

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<PawnKindDef>
+		<defName>CS_Survivor</defName>
+		<label>survivor</label>
+		<race>Human</race>
+		<defaultFactionDef>CS_MoonlitExile</defaultFactionDef>
+		<combatPower>40</combatPower>
+		<isFighter>false</isFighter>
+		<minGenerationAge>20</minGenerationAge>
+		<maxGenerationAge>50</maxGenerationAge>
+		<backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<useFactionXenotypes>false</useFactionXenotypes>
+		<xenotypeSet>
+			<xenotypeChances>
+				<VRE_Wolfman>999</VRE_Wolfman>
+			</xenotypeChances>
+		</xenotypeSet>
+		<itemQuality>Normal</itemQuality>
+		<apparelMoney>0</apparelMoney>
+		<apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+		<apparelIgnorePollution>true</apparelIgnorePollution>
+		<techHediffsMoney>0</techHediffsMoney>
+		<techHediffsChance>0</techHediffsChance>
+		<initialWillRange>1~3</initialWillRange>
+		<initialResistanceRange>13~21</initialResistanceRange>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MedievalCommon</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>
+	</PawnKindDef>
+	<PawnKindDef Name="CS_WerewolfHunterBase" Abstract="True">
+		<race>Human</race>
+		<defaultFactionDef>CS_WerewolfHunters</defaultFactionDef>
+		<isFighter>true</isFighter>
+		<minGenerationAge>18</minGenerationAge>
+		<maxGenerationAge>60</maxGenerationAge>
+		<backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+		<chemicalAddictionChance>0.05</chemicalAddictionChance>
+		<invNutrition>2.55</invNutrition>
+		<invFoodDef>Pemmican</invFoodDef>
+		<itemQuality>Normal</itemQuality>
+		<gearHealthRange>0.3~1.1</gearHealthRange>
+		<apparelMoney>250~500</apparelMoney>
+		<apparelTags>
+			<li>VFEM2_Medieval</li>
+		</apparelTags>
+		<weaponMoney>20000</weaponMoney>
+		<techHediffsMoney>50~50</techHediffsMoney>
+		<techHediffsTags>
+			<li>Poor</li>
+		</techHediffsTags>
+		<techHediffsChance>0.1</techHediffsChance>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+		<initialWillRange>2~4</initialWillRange>
+		<initialResistanceRange>14~22</initialResistanceRange>
+		<backstoryFiltersOverride>
+			<li>
+				<categories>
+					<li>MedievalCommon</li>
+				</categories>
+			</li>
+		</backstoryFiltersOverride>
+	</PawnKindDef>
+	<PawnKindDef ParentName="CS_WerewolfHunterBase">
+		<defName>CS_WerewolfHunter</defName>
+		<label>werewolf hunter</label>
+		<labelPlural>werewolf hunters</labelPlural>
+		<combatPower>50</combatPower>
+		<itemQuality>Poor</itemQuality>
+		<apparelMoney>180~360</apparelMoney>
+		<apparelRequired>
+			<li>Apparel_HatHood</li>
+			<li>VFEM2_Apparel_Mantle</li>
+			<li>Apparel_BasicShirt</li>
+			<li>Apparel_Pants</li>
+		</apparelRequired>
+		<weaponTags>
+			<li>CS_HunterBow</li>
+		</weaponTags>
+		<initialWillRange>1~3</initialWillRange>
+		<initialResistanceRange>10~17</initialResistanceRange>
+	</PawnKindDef>
+	<PawnKindDef ParentName="CS_WerewolfHunterBase">
+		<defName>CS_HunterSwordsman</defName>
+		<label>hunter swordsman</label>
+		<labelPlural>hunter swordsmen</labelPlural>
+		<combatPower>70</combatPower>
+		<apparelRequired>
+			<li>VFEM2_Apparel_LeatherArmor</li>
+			<li>Apparel_HatHood</li>
+			<li>Apparel_BasicShirt</li>
+			<li>Apparel_Pants</li>
+		</apparelRequired>
+		<weaponTags>
+			<li>CS_HunterSword</li>
+		</weaponTags>
+		<weaponStuffOverride>Silver</weaponStuffOverride>
+	</PawnKindDef>
+	<PawnKindDef ParentName="CS_WerewolfHunterBase">
+		<defName>CS_HunterPikeman</defName>
+		<label>hunter pikeman</label>
+		<labelPlural>hunter pikemen</labelPlural>
+		<combatPower>70</combatPower>
+		<apparelRequired>
+			<li>VFEM2_Apparel_PaddedArmor</li>
+			<li>VFEM2_Apparel_PaddedHelmet</li>
+		</apparelRequired>
+		<weaponTags>
+			<li>VFEM2_Pike</li>
+		</weaponTags>
+		<weaponStuffOverride>Steel</weaponStuffOverride>
+	</PawnKindDef>
+	<PawnKindDef ParentName="CS_WerewolfHunterBase">
+		<defName>CS_HunterCrossbowman</defName>
+		<label>hunter crossbowman</label>
+		<labelPlural>hunter crossbowmen</labelPlural>
+		<combatPower>85</combatPower>
+		<apparelRequired>
+			<li>VFEM2_Apparel_PaddedArmor</li>
+			<li>Apparel_HatHood</li>
+		</apparelRequired>
+		<weaponMoney>500~750</weaponMoney>
+		<weaponTags>
+			<li>VFEM2_Arbalest</li>
+		</weaponTags>
+	</PawnKindDef>
+	<PawnKindDef ParentName="CS_WerewolfHunterBase">
+		<defName>CS_MasterHunter</defName>
+		<label>master hunter</label>
+		<labelPlural>master hunters</labelPlural>
+		<factionLeader>true</factionLeader>
+		<combatPower>120</combatPower>
+		<minGenerationAge>30</minGenerationAge>
+		<itemQuality>Good</itemQuality>
+		<gearHealthRange>0.6~1.1</gearHealthRange>
+		<apparelMoney>400~700</apparelMoney>
+		<apparelRequired>
+			<li>VFEM2_Apparel_HeavyLeatherArmor</li>
+			<li>VFEM2_Apparel_HeavyLeatherHelmet</li>
+			<li>Apparel_BasicShirt</li>
+			<li>Apparel_Pants</li>
+		</apparelRequired>
+		<weaponTags>
+			<li>CS_HunterSword</li>
+		</weaponTags>
+		<weaponStuffOverride>Silver</weaponStuffOverride>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>19~26</initialResistanceRange>
+	</PawnKindDef>
+</Defs>
