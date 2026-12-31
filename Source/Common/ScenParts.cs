@@ -15,7 +15,7 @@ namespace CS.Common
 		private const int SearchStep = 3;
 		private const int Margin = 2;
 
-		private static Map reservedMap;
+		private static WeakReference reservedMap;
 		private static CellRect reserved;
 
 		public static CellRect FindRect(Map map, IntVec3 origin, IntVec2 size, int frontSpace = 0)
@@ -44,12 +44,12 @@ namespace CS.Common
 				fewest = bad;
 				if (bad == 0) break;
 			}
-			reservedMap = map;
+			reservedMap = new WeakReference(map);
 			reserved = WithFront(best, frontSpace);
 			return best;
 		}
 
-		public static bool IsReserved(Map map, IntVec3 cell, int margin) => map == reservedMap && reserved.ExpandedBy(margin).Contains(cell);
+		public static bool IsReserved(Map map, IntVec3 cell, int margin) => reservedMap?.Target == map && reserved.ExpandedBy(margin).Contains(cell);
 
 		public static CellRect WithFront(CellRect rect, int frontSpace) => CellRect.FromLimits(rect.minX, rect.minZ - frontSpace, rect.maxX, rect.maxZ);
 
