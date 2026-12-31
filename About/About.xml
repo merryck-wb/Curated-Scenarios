@@ -3,21 +3,7 @@
 	<name>Curated Scenarios</name>
 	<author>Mocho</author>
 	<packageId>Mocho.CuratedScenarios</packageId>
-	<description>Adds ten new scenarios. Each one only appears if you have the mods it needs.
-
-Medieval and earlier
-- Disgraced Knight: Vanilla Factions Expanded - Medieval 2
-- Lost Legion: Vanilla Factions Expanded - Classical
-- Moonlit Exile: Vanilla Factions Expanded - Medieval 2 and Vanilla Races Expanded - Lycanthrope
-- Roadside Inn: Hospitality and Vanilla Factions Expanded - Medieval 2
-- Runaway Lovers: Vanilla Factions Expanded - Medieval 2
-- Viking Raiders: Vanilla Factions Expanded - Medieval 2
-
-Industrial and later
-- Awakened Cryptowarrior: Vanilla Quests Expanded - Cryptoforge
-- Frontier Hospital: Hospital
-- Homestead: Biotech and Vanilla Factions Expanded - Settlers
-- Void Hunt: Anomaly and Vanilla Races Expanded - Archon</description>
+	<description>Adds a collection of new scenarios. Each one only shows up if you have the mods it requires. See the Steam page for the full list.</description>
 	<supportedVersions>
 		<li>1.7</li>
 	</supportedVersions>
