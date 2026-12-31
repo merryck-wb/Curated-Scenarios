@@ -13,6 +13,5 @@
     <Reference Include="$(GameDir)UnityStubs.dll" Private="false" />
     <Reference Include="$(GameDir)Waylith.dll" Private="false" />
     <Reference Include="..\..\Common\Assemblies\CS_Common.dll" Private="false" />
-    <Reference Include="$(GameDir)..\..\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll" Private="false" />
   </ItemGroup>
 </Project>
