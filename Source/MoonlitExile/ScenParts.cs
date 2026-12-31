@@ -61,13 +61,14 @@ namespace CS.MoonlitExile
 			Scribe_Values.Look(ref firstHuntPoints, "firstHuntPoints");
 			Scribe_Values.Look(ref nextHuntTick, "nextHuntTick", -1);
 			Scribe_Values.Look(ref hunted, "hunted");
+			if (Scribe.mode == LoadSaveMode.PostLoadInit) RevealHunters();
 		}
 
 		public override bool HasNullDefs() => base.HasNullDefs() || incident == null;
 
 		public override void PostGameStart()
 		{
-			var hunters = FactionGenerator.NewGeneratedFaction(new FactionGeneratorParms(WerewolfHuntExtension.Of(incident).hunters));
+			var hunters = FactionGenerator.NewGeneratedFaction(new FactionGeneratorParms(WerewolfHuntExtension.Of(incident).hunters, hidden: false));
 			Find.FactionManager.Add(hunters);
 			foreach (var other in Find.FactionManager.AllFactionsListForReading)
 			{
@@ -78,6 +79,13 @@ namespace CS.MoonlitExile
 			PlaceKeep(hunters);
 			hunted = false;
 			nextHuntTick = Find.TickManager.TicksGame + (int)(firstHuntDays.RandomInRange * GenDate.TicksPerDay);
+		}
+
+		private void RevealHunters()
+		{
+			if (incident == null || Find.World == null) return;
+			var hunters = Find.FactionManager.FirstFactionOfDef(WerewolfHuntExtension.Of(incident).hunters);
+			if (hunters != null) hunters.hidden ??= false;
 		}
 
 		private void PlaceKeep(Faction hunters)

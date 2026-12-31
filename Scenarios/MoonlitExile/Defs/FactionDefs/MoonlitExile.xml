@@ -49,6 +49,7 @@
 		<leaderTitle>master hunter</leaderTitle>
 		<factionIconPath>CS_WerewolfHunters_Map</factionIconPath>
 		<permanentEnemy>true</permanentEnemy>
+		<hidden>true</hidden>
 		<canMakeRandomly>false</canMakeRandomly>
 		<maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
 		<startingCountAtWorldCreation>0</startingCountAtWorldCreation>
