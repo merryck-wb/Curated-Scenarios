@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<TerrainDef Name="CS_WeatheredTileBase" ParentName="FloorBase" Abstract="True">
+		<renderPrecedence>220</renderPrecedence>
+		<statBases>
+			<MarketValue>0</MarketValue>
+			<Beauty>0</Beauty>
+		</statBases>
+		<isPaintable>true</isPaintable>
+		<designationCategory Inherit="False" IsNull="True" />
+	</TerrainDef>
+	<TerrainDef ParentName="CS_WeatheredTileBase">
+		<defName>CS_WeatheredKemeticFineTile</defName>
+		<label>weathered kemetic fine tile</label>
+		<description>Fine stone tiles in a kemetic style, cracked and worn by the ages.</description>
+		<texturePath>Terrain/Surfaces/AM_KemeticFineStoneTiles</texturePath>
+		<color>(158,153,135)</color>
+	</TerrainDef>
+	<TerrainDef ParentName="CS_WeatheredTileBase">
+		<defName>CS_WeatheredKemeticTile</defName>
+		<label>weathered kemetic tile</label>
+		<description>Stone tiles in a kemetic style, cracked and worn by the ages.</description>
+		<texturePath>Terrain/Surfaces/AM_KemeticStoneTiles</texturePath>
+		<color>(126,104,94)</color>
+	</TerrainDef>
+	<TerrainDef ParentName="CS_WeatheredTileBase">
+		<defName>CS_WeatheredMesoamericanFineTile</defName>
+		<label>weathered mesoamerican fine tile</label>
+		<description>Fine stone tiles in a mesoamerican style, cracked and worn by the ages.</description>
+		<texturePath>Terrain/Surfaces/AM_MesoamericanFineStoneTiles</texturePath>
+		<color>(158,153,135)</color>
+	</TerrainDef>
+	<TerrainDef ParentName="CS_WeatheredTileBase">
+		<defName>CS_WeatheredMesoamericanTile</defName>
+		<label>weathered mesoamerican tile</label>
+		<description>Stone tiles in a mesoamerican style, cracked and worn by the ages.</description>
+		<texturePath>Terrain/Surfaces/AM_MesoamericanStoneTiles</texturePath>
+		<color>(158,153,135)</color>
+	</TerrainDef>
+</Defs>

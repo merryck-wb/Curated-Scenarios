@@ -166,6 +166,7 @@ namespace CS.VikingRaiders
 		public override void PostMapGenerate(Map map)
 		{
 			if (Find.GameInitData == null) return;
+			StructurePlacement.RestoreRemoved(map, spawned);
 			foreach (var cell in placedRect)
 			{
 				foreach (var thing in cell.GetThingList(map).ToList())

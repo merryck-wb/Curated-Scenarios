@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Biotech</li>
+			<li>Anomaly</li>
+		</mods>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/GenStepDef[defName="AncientExostriderRemains" or defName="VoidMonolith"]/genStep/*[self::validators or self::fallbackValidators]</xpath>
+			<value>
+				<li Class="CS.Common.ScattererValidator_AvoidStartingStructure">
+					<margin>8</margin>
+				</li>
+			</value>
+		</match>
+	</Operation>
+</Patch>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenPartDef>
+		<defName>CS_StartingRuin</defName>
+		<label>starting ruin</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.RuinHaunters.ScenPart_StartingRuin</scenPartClass>
+	</ScenPartDef>
+</Defs>

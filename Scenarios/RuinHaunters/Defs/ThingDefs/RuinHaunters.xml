@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef Name="CS_WeatheredMonumentBase" ParentName="BuildingBase" Abstract="True">
+		<thingClass>Building</thingClass>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<color>(158,153,135)</color>
+		</graphicData>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>Impassable</passability>
+		<pathCost>50</pathCost>
+		<fillPercent>1</fillPercent>
+		<blockWind>true</blockWind>
+		<castEdgeShadows>false</castEdgeShadows>
+		<rotatable>false</rotatable>
+		<canOverlapZones>false</canOverlapZones>
+		<statBases>
+			<Flammability>0</Flammability>
+		</statBases>
+		<building>
+			<claimable>false</claimable>
+			<deconstructible>false</deconstructible>
+			<isInert>true</isInert>
+		</building>
+	</ThingDef>
+	<ThingDef ParentName="CS_WeatheredMonumentBase">
+		<defName>CS_WeatheredSphinx</defName>
+		<label>weathered sphinx</label>
+		<description>A truly colossal statue of a sphinx, a mythical creature with the head of a human, and the body of a lion. It has worn smooth over the ages, and it is far too large to take apart.</description>
+		<graphicData>
+			<texPath>Things/Building/BuildingStyles/Kemetic/AM_Sphynx</texPath>
+			<drawSize>(12,18)</drawSize>
+		</graphicData>
+		<drawOffscreen>true</drawOffscreen>
+		<size>(12,18)</size>
+		<statBases>
+			<MaxHitPoints>50000</MaxHitPoints>
+			<Beauty>1000</Beauty>
+		</statBases>
+	</ThingDef>
+	<ThingDef ParentName="CS_WeatheredMonumentBase">
+		<defName>CS_SealedPyramid</defName>
+		<label>sealed pyramid</label>
+		<description>A stone structure whose outer surfaces are triangular and converge to a single step at the top. The entrance has been sealed shut, and the stones are too large to take apart.</description>
+		<graphicData>
+			<texPath>Things/Building/BuildingStyles/Kemetic/AM_Pyramid</texPath>
+			<drawSize>(7.8,7.8)</drawSize>
+		</graphicData>
+		<castEdgeShadows>true</castEdgeShadows>
+		<size>(7,7)</size>
+		<statBases>
+			<MaxHitPoints>5000</MaxHitPoints>
+			<Beauty>100</Beauty>
+		</statBases>
+	</ThingDef>
+	<ThingDef ParentName="CS_WeatheredMonumentBase">
+		<defName>CS_WeatheredPyramid</defName>
+		<label>weathered pyramid</label>
+		<description>A truly colossal stepped pyramid with long stairways leading up to a temple at the top. It has worn down over the ages, and it is far too large to take apart.</description>
+		<graphicData>
+			<texPath>Things/Building/BuildingStyles/Mesoamerican/AM_MesoamericanPyramid</texPath>
+			<drawSize>(24,24)</drawSize>
+		</graphicData>
+		<drawOffscreen>true</drawOffscreen>
+		<size>(24,24)</size>
+		<statBases>
+			<MaxHitPoints>75000</MaxHitPoints>
+			<Beauty>1000</Beauty>
+		</statBases>
+	</ThingDef>
+</Defs>

@@ -100,6 +100,7 @@ namespace CS.AwakenedCryptowarrior
 		public override void PostMapGenerate(Map map)
 		{
 			if (Find.GameInitData == null) return;
+			StructurePlacement.RestoreRemoved(map, spawned);
 			var hiveRooms = spawned.OfType<Hive>().Where(h => h.Spawned).Select(h => h.GetRoom()).ToHashSet();
 			foreach (var cell in InsideCells())
 			{

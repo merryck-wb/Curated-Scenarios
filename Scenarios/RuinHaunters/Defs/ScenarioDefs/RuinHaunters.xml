@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>CS_RuinHaunters</defName>
+		<label>Ruin Haunters</label>
+		<description>You have wandered for as long as you can remember, eating what you find and sleeping wherever you stop. One day, you came upon a strange place of stone. Something as big as a hill rises over the broken rock, and there are animals and people in the stone that never move. When you cried out, something inside cried back. It frightened you, yet when night came, none of you wanted to leave.\n\nNote: Since you start without the ability to do basic tasks, this is a difficult scenario.</description>
+		<modExtensions>
+			<li Class="ProgressionScenarios.ScenarioExtension" MayRequire="ferny.ProgressionScenarios">
+				<iconPath>CS_RuinHaunters</iconPath>
+			</li>
+		</modExtensions>
+		<scenario>
+			<summary>Three wild people settle in the ruins of a forgotten civilization.</summary>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>VFET_WildMen</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>You have wandered for as long as you can remember, eating what you find and sleeping wherever you stop. One day, you came upon a strange place of stone. Something as big as a hill rises over the broken rock, and there are animals and people in the stone that never move. When you cried out, something inside cried back. It frightened you, yet when night came, none of you wanted to leave.</text>
+					<closeSound>VFET_GameStartSting_WildMen</closeSound>
+				</li>
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
+					<def>ConfigPage_ConfigureStartingPawns</def>
+					<pawnCount>3</pawnCount>
+					<pawnChoiceCount>8</pawnChoiceCount>
+				</li>
+				<li Class="CS.RuinHaunters.ScenPart_StartingRuin">
+					<def>CS_StartingRuin</def>
+					<prefab>CS_RuinHaunters_Mesoamerican</prefab>
+					<dryPrefab>CS_RuinHaunters_Egyptian</dryPrefab>
+					<structureLabel>an ancient ruin</structureLabel>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>Standing</method>
+					<visible>false</visible>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>VFET_Stake</thingDef>
+					<quality>Good</quality>
+				</li>
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>WoodLog</thingDef>
+					<count>220</count>
+					<allowRoofed>true</allowRoofed>
+				</li>
+				<li Class="ScenPart_CreateIncident">
+					<def>CreateIncident</def>
+					<incident>WildManWandersIn</incident>
+					<intervalDays>16.6</intervalDays>
+				</li>
+				<li Class="UIRethemed.LoadingScreen.ScenPart_LoadingBackground" MayRequire="LazyFridayStudio.UIRethemed.LoadingScreen">
+					<def>UIRethemedLoadingScreen_Background</def>
+					<background>Neolithic</background>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+</Defs>

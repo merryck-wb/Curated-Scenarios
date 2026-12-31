@@ -15,10 +15,13 @@ namespace CS.Common
 		private const int SearchStep = 3;
 		private const int Margin = 2;
 
+		private static Map reservedMap;
+		private static CellRect reserved;
+
 		public static CellRect FindRect(Map map, IntVec3 origin, IntVec2 size, int frontSpace = 0)
 		{
-			var bounds = new CellRect(0, 0, map.Size.x, map.Size.z).ContractedBy(10);
-			var best = CellRect.CenteredOn(map.Center, size.x, size.z);
+			var bounds = map.BoundsRect(10);
+			var best = CellRect.CenteredOn(bounds.CenterCell, size.x, size.z);
 			var fewest = int.MaxValue;
 			var offsets = new List<IntVec3>();
 			for (var x = -SearchRadius; x <= SearchRadius; x += SearchStep)
@@ -41,8 +44,12 @@ namespace CS.Common
 				fewest = bad;
 				if (bad == 0) break;
 			}
+			reservedMap = map;
+			reserved = WithFront(best, frontSpace);
 			return best;
 		}
+
+		public static bool IsReserved(Map map, IntVec3 cell, int margin) => map == reservedMap && reserved.ExpandedBy(margin).Contains(cell);
 
 		public static CellRect WithFront(CellRect rect, int frontSpace) => CellRect.FromLimits(rect.minX, rect.minZ - frontSpace, rect.maxX, rect.maxZ);
 
@@ -61,15 +68,32 @@ namespace CS.Common
 
 		public static void Clear(Map map, IntVec3 cell)
 		{
+			ClearThings(map, cell);
+			if (!cell.GetTerrain(map).affordances.Contains(TerrainAffordanceDefOf.Heavy)) map.terrainGrid.SetTerrain(cell, TerrainDefOf.Soil);
+		}
+
+		public static void ClearThings(Map map, IntVec3 cell)
+		{
 			foreach (var thing in cell.GetThingList(map).ToList())
 			{
 				if (thing.def.destroyable && thing is not Pawn) thing.Destroy();
 			}
 			map.roofGrid.SetRoof(cell, null);
-			if (!cell.GetTerrain(map).affordances.Contains(TerrainAffordanceDefOf.Heavy)) map.terrainGrid.SetTerrain(cell, TerrainDefOf.Soil);
 		}
 
 		public static bool IsJunk(Thing thing) => thing is Building && thing.def.destroyable && thing.Faction == null;
+
+		public static void RestoreRemoved(Map map, IEnumerable<Thing> things)
+		{
+			foreach (var thing in things.Where(t => !t.Spawned && !t.Destroyed && t.ParentHolder == null).ToList()) GenSpawn.Spawn(thing, thing.Position, map, thing.Rotation);
+		}
+	}
+
+	public class ScattererValidator_AvoidStartingStructure : ScattererValidator
+	{
+		public int margin;
+
+		public override bool Allows(IntVec3 c, Map map) => !StructurePlacement.IsReserved(map, c, margin);
 	}
 
 	public class ScenPart_StartingPrefab : ScenPart
@@ -86,6 +110,8 @@ namespace CS.Common
 		private readonly List<Thing> spawned = new List<Thing>();
 
 		public CellRect PlacedRect { get; private set; }
+
+		protected virtual Faction Owner => Faction.OfPlayer;
 
 		public override void ExposeData()
 		{
@@ -119,13 +145,18 @@ namespace CS.Common
 		public override void GenerateIntoMap(Map map)
 		{
 			if (Find.GameInitData == null) return;
+			Place(map, prefab, startCell, roofs);
+		}
+
+		protected void Place(Map map, PrefabDef prefab, IntVec3 startCell, List<CellRect> roofs)
+		{
 			spawned.Clear();
 			PlacedRect = StructurePlacement.FindRect(map, MapGenerator.PlayerStartSpot, prefab.size, frontSpace);
-			StructurePlacement.Clear(map, StructurePlacement.WithFront(PlacedRect, frontSpace));
+			ClearGround(map, prefab, StructurePlacement.WithFront(PlacedRect, frontSpace));
 			var center = PlacedRect.Min + new IntVec3((prefab.size.x - 1) / 2, 0, (prefab.size.z - 1) / 2);
-			PrefabUtility.SpawnPrefab(prefab, map, center, Rot4.North, Faction.OfPlayer, spawned, overrideSpawnData: MatchStuff, onSpawned: Prepare);
+			PrefabUtility.SpawnPrefab(prefab, map, center, Rot4.North, Owner, spawned, overrideSpawnData: MatchStuff, onSpawned: Prepare);
 			map.regionAndRoomUpdater.RebuildAllRegionsAndRooms();
-			Roof(map, PlacedRect);
+			Roof(map, PlacedRect, roofs);
 			MapGenerator.UsedRects.Add(PlacedRect);
 			MapGenerator.PlayerStartSpot = PlacedRect.Min + startCell;
 			MapGenerator.rootsToUnfog.AddRange(PlacedRect.ExpandedBy(1).Corners.Where(c => c.Standable(map) && !c.Roofed(map)));
@@ -134,6 +165,7 @@ namespace CS.Common
 		public override void PostMapGenerate(Map map)
 		{
 			if (Find.GameInitData == null) return;
+			StructurePlacement.RestoreRemoved(map, spawned);
 			foreach (var cell in PlacedRect)
 			{
 				map.fogGrid.Unfog(cell);
@@ -152,7 +184,9 @@ namespace CS.Common
 			return Tuple.Create(data.def, GenStuff.DefaultStuffFor(data.def));
 		}
 
-		private void Prepare(Thing thing)
+		protected virtual void ClearGround(Map map, PrefabDef prefab, CellRect rect) => StructurePlacement.Clear(map, rect);
+
+		protected virtual void Prepare(Thing thing)
 		{
 			if (thing is Plant plant)
 			{
@@ -166,7 +200,7 @@ namespace CS.Common
 			else refuelable.ConsumeFuel(refuelable.Fuel);
 		}
 
-		private void Roof(Map map, CellRect rect)
+		private static void Roof(Map map, CellRect rect, List<CellRect> roofs)
 		{
 			if (roofs != null)
 			{
