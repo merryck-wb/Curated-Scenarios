@@ -3,7 +3,7 @@
 	<ScenarioDef ParentName="ScenarioBase">
 		<defName>CS_RuinHaunters</defName>
 		<label>Ruin Haunters</label>
-		<description>You have wandered for as long as you can remember, eating what you find and sleeping wherever you stop. One day, you came upon a strange place of stone. Something as big as a hill rises over the broken rock, and there are animals and people in the stone that never move. When you cried out, something inside cried back. It frightened you, yet when night came, none of you wanted to leave.\n\nNote: Since you start without the ability to do basic tasks, this is a difficult scenario.</description>
+		<description>No grass grows on this mountain. Its sides are as smooth as still water, and the fires inside it never die and never make smoke. When you press your ear to the rock, it hums like a hive with no bees. Beside it stands a smaller pile of stone, watched by people of rock who never move and never eat. You have never stayed in one place for long, yet you have been here for many nights. Now you sleep facing its fires, and when you find loose stones, you stack them into the same sharp shape, without knowing why.\n\nNote: Since you start without the ability to do basic tasks, this is a difficult scenario.</description>
 		<modExtensions>
 			<li Class="ProgressionScenarios.ScenarioExtension" MayRequire="ferny.ProgressionScenarios">
 				<iconPath>CS_RuinHaunters</iconPath>
@@ -18,7 +18,7 @@
 			<parts>
 				<li Class="ScenPart_GameStartDialog">
 					<def>GameStartDialog</def>
-					<text>You have wandered for as long as you can remember, eating what you find and sleeping wherever you stop. One day, you came upon a strange place of stone. Something as big as a hill rises over the broken rock, and there are animals and people in the stone that never move. When you cried out, something inside cried back. It frightened you, yet when night came, none of you wanted to leave.</text>
+					<text>No grass grows on this mountain. Its sides are as smooth as still water, and the fires inside it never die and never make smoke. When you press your ear to the rock, it hums like a hive with no bees. Beside it stands a smaller pile of stone, watched by people of rock who never move and never eat.\n\nYou have never stayed in one place for long, yet you have been here for many nights. Now you sleep facing its fires, and when you find loose stones, you stack them into the same sharp shape, without knowing why.</text>
 					<closeSound>VFET_GameStartSting_WildMen</closeSound>
 				</li>
 				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
@@ -28,8 +28,7 @@
 				</li>
 				<li Class="CS.RuinHaunters.ScenPart_StartingRuin">
 					<def>CS_StartingRuin</def>
-					<prefab>CS_RuinHaunters_Mesoamerican</prefab>
-					<dryPrefab>CS_RuinHaunters_Egyptian</dryPrefab>
+					<prefab>CS_RuinHaunters</prefab>
 					<structureLabel>an ancient ruin</structureLabel>
 				</li>
 				<li Class="ScenPart_PlayerPawnsArriveMethod">

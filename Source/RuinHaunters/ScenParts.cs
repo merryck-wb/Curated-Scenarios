@@ -17,21 +17,9 @@ namespace CS.RuinHaunters
 	{
 		private static readonly FloatRange Condition = new FloatRange(0.4f, 0.9f);
 
-		public PrefabDef dryPrefab;
-
 		private RuinExtension ruin;
 
 		protected override Faction Owner => null;
-
-		public override void ExposeData()
-		{
-			base.ExposeData();
-			Scribe_Defs.Look(ref dryPrefab, "dryPrefab");
-		}
-
-		public override bool HasNullDefs() => base.HasNullDefs() || dryPrefab == null;
-
-		public override int GetHashCode() => base.GetHashCode() ^ (dryPrefab?.GetHashCode() ?? 0);
 
 		public override IEnumerable<string> GetSummaryListEntries(string tag)
 		{
@@ -41,9 +29,8 @@ namespace CS.RuinHaunters
 		public override void GenerateIntoMap(Map map)
 		{
 			if (Find.GameInitData == null) return;
-			var chosen = IsDry(map) ? dryPrefab : prefab;
-			ruin = chosen.GetModExtension<RuinExtension>();
-			Place(map, chosen, ruin.startCell, ruin.roofs);
+			ruin = prefab.GetModExtension<RuinExtension>();
+			Place(map, prefab, ruin.startCell, ruin.roofs);
 		}
 
 		public override void PostMapGenerate(Map map)
