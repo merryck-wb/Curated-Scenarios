@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<PrefabDef>
-		<defName>CS_RuinHaunters</defName>
-		<size>(57, 54)</size>
+		<defName>CS_RuinHaunters_Egyptian</defName>
+		<size>(57, 43)</size>
 		<rotations>North</rotations>
 		<modExtensions>
 			<li Class="CS.RuinHaunters.RuinExtension">
@@ -19,24 +19,12 @@
 			</li>
 		</modExtensions>
 		<things>
-			<CS_DerelictPyramid>
-				<position>(27, 0, 38)</position>
-			</CS_DerelictPyramid>
+			<CS_WeatheredSphinx>
+				<position>(27, 0, 33)</position>
+			</CS_WeatheredSphinx>
 			<CS_SealedPyramid>
 				<position>(49, 0, 36)</position>
 			</CS_SealedPyramid>
-			<CS_DerelictObelisk>
-				<position>(17, 0, 23)</position>
-			</CS_DerelictObelisk>
-			<CS_DerelictObelisk>
-				<position>(38, 0, 23)</position>
-			</CS_DerelictObelisk>
-			<CS_DerelictStele>
-				<position>(21, 0, 25)</position>
-			</CS_DerelictStele>
-			<CS_DerelictStele>
-				<position>(34, 0, 25)</position>
-			</CS_DerelictStele>
 			<Wall>
 				<rects>
 					<li>(10,4,11,4)</li>
@@ -66,7 +54,9 @@
 					<li>(16,25,16,26)</li>
 					<li>(44,25,45,25)</li>
 					<li>(47,25,48,25)</li>
-					<li>(40,27,40,29)</li>
+					<li>(39,27,40,27)</li>
+					<li>(16,28,16,31)</li>
+					<li>(40,28,40,29)</li>
 					<li>(1,31,6,31)</li>
 					<li>(9,31,13,31)</li>
 					<li>(15,31,15,31)</li>
@@ -76,16 +66,6 @@
 				</rects>
 				<stuff>BlocksLimestone</stuff>
 			</Wall>
-			<Door>
-				<position>(41, 0, 15)</position>
-				<relativeRotation>Clockwise</relativeRotation>
-				<stuff>BlocksLimestone</stuff>
-			</Door>
-			<Door>
-				<position>(49, 0, 13)</position>
-				<relativeRotation>Clockwise</relativeRotation>
-				<stuff>BlocksLimestone</stuff>
-			</Door>
 			<Column>
 				<positions>
 					<li>(3, 0, 22)</li>
@@ -127,6 +107,8 @@
 			</SculptureGrand>
 			<SculptureLarge>
 				<positions>
+					<li>(19, 0, 25)</li>
+					<li>(35, 0, 25)</li>
 					<li>(44, 0, 31)</li>
 					<li>(54, 0, 31)</li>
 				</positions>
@@ -153,17 +135,6 @@
 				<position>(46, 0, 23)</position>
 				<stuff>BlocksLimestone</stuff>
 			</Altar_Small>
-			<Bookcase>
-				<position>(47, 0, 17)</position>
-				<relativeRotation>Opposite</relativeRotation>
-				<stuff>WoodLog</stuff>
-			</Bookcase>
-			<Bed>
-				<position>(54, 0, 15)</position>
-				<relativeRotation>Opposite</relativeRotation>
-				<stuff>BlocksLimestone</stuff>
-				<quality>Poor</quality>
-			</Bed>
 			<Table1x2c>
 				<position>(45, 0, 13)</position>
 				<relativeRotation>Clockwise</relativeRotation>
@@ -182,6 +153,7 @@
 					<li>(6, 0, 15)</li>
 					<li>(9, 0, 18)</li>
 					<li>(9, 0, 8)</li>
+					<li>(38, 0, 30)</li>
 					<li>(20, 0, 14)</li>
 					<li>(36, 0, 16)</li>
 					<li>(23, 0, 4)</li>
@@ -199,6 +171,8 @@
 					<li>(0, 0, 24)</li>
 					<li>(1, 0, 23)</li>
 					<li>(14, 0, 31)</li>
+					<li>(16, 0, 27)</li>
+					<li>(17, 0, 27)</li>
 					<li>(40, 0, 15)</li>
 					<li>(56, 0, 11)</li>
 					<li>(56, 0, 12)</li>
@@ -221,6 +195,7 @@
 					<li>(8, 0, 7)</li>
 					<li>(9, 0, 5)</li>
 					<li>(12, 0, 4)</li>
+					<li>(39, 0, 29)</li>
 					<li>(41, 0, 30)</li>
 					<li>(49, 0, 24)</li>
 					<li>(50, 0, 25)</li>
@@ -228,11 +203,6 @@
 					<li>(52, 0, 22)</li>
 					<li>(16, 0, 23)</li>
 					<li>(16, 0, 24)</li>
-					<li>(15, 0, 29)</li>
-					<li>(15, 0, 30)</li>
-					<li>(14, 0, 29)</li>
-					<li>(40, 0, 30)</li>
-					<li>(41, 0, 28)</li>
 				</positions>
 			</Filth_RubbleBuilding>
 		</things>
@@ -252,7 +222,7 @@
 					<li>(21,5,21,22)</li>
 					<li>(22,5,22,7)</li>
 					<li>(23,8,23,22)</li>
-					<li>(22,9,22,22)</li>
+					<li>(22,9,22,24)</li>
 					<li>(24,10,24,23)</li>
 					<li>(25,11,25,11)</li>
 					<li>(25,13,26,17)</li>
@@ -260,24 +230,27 @@
 					<li>(30,14,31,18)</li>
 					<li>(27,15,27,24)</li>
 					<li>(29,15,29,22)</li>
-					<li>(32,16,32,22)</li>
-					<li>(33,17,33,22)</li>
-					<li>(34,17,34,22)</li>
+					<li>(32,16,32,24)</li>
+					<li>(33,17,33,24)</li>
+					<li>(34,17,34,23)</li>
 					<li>(35,17,35,17)</li>
 					<li>(19,18,20,18)</li>
 					<li>(25,18,25,20)</li>
 					<li>(28,18,28,18)</li>
 					<li>(36,18,36,21)</li>
 					<li>(20,19,20,19)</li>
-					<li>(26,19,26,23)</li>
+					<li>(26,19,26,24)</li>
 					<li>(31,19,31,23)</li>
-					<li>(35,19,35,22)</li>
+					<li>(35,19,35,24)</li>
 					<li>(37,19,37,20)</li>
-					<li>(19,20,19,22)</li>
-					<li>(28,20,28,23)</li>
-					<li>(20,21,20,22)</li>
+					<li>(19,20,19,23)</li>
+					<li>(28,20,28,24)</li>
+					<li>(20,21,20,23)</li>
 					<li>(30,21,30,21)</li>
-					<li>(25,22,25,23)</li>
+					<li>(25,22,25,24)</li>
+					<li>(37,22,37,23)</li>
+					<li>(36,23,36,23)</li>
+					<li>(21,24,21,24)</li>
 					<li>(29,24,30,24)</li>
 				</rects>
 			</CS_WeatheredKemeticFineTile>
@@ -313,7 +286,7 @@
 					<li>(5,19,5,20)</li>
 					<li>(7,19,7,19)</li>
 					<li>(9,19,9,29)</li>
-					<li>(13,19,13,26)</li>
+					<li>(13,19,13,29)</li>
 					<li>(38,19,38,21)</li>
 					<li>(40,19,40,21)</li>
 					<li>(42,19,42,19)</li>
@@ -322,8 +295,8 @@
 					<li>(50,19,51,20)</li>
 					<li>(1,20,1,20)</li>
 					<li>(8,20,8,25)</li>
-					<li>(16,20,16,21)</li>
-					<li>(18,20,18,21)</li>
+					<li>(16,20,16,22)</li>
+					<li>(18,20,18,22)</li>
 					<li>(20,20,20,20)</li>
 					<li>(39,20,39,21)</li>
 					<li>(41,20,41,21)</li>
@@ -331,8 +304,9 @@
 					<li>(49,20,49,22)</li>
 					<li>(7,21,7,23)</li>
 					<li>(11,21,12,24)</li>
-					<li>(14,21,15,22)</li>
-					<li>(17,21,17,21)</li>
+					<li>(14,21,14,25)</li>
+					<li>(15,21,15,22)</li>
+					<li>(17,21,17,22)</li>
 					<li>(37,21,37,21)</li>
 					<li>(51,21,51,24)</li>
 					<li>(5,22,5,24)</li>
@@ -340,7 +314,6 @@
 					<li>(50,22,50,23)</li>
 					<li>(1,23,1,23)</li>
 					<li>(10,23,10,26)</li>
-					<li>(14,23,14,24)</li>
 					<li>(44,23,44,23)</li>
 					<li>(4,24,4,30)</li>
 					<li>(46,24,46,24)</li>
@@ -349,15 +322,16 @@
 					<li>(11,25,11,25)</li>
 					<li>(1,26,1,26)</li>
 					<li>(5,26,5,26)</li>
-					<li>(12,26,12,28)</li>
+					<li>(12,26,12,30)</li>
+					<li>(15,26,15,26)</li>
 					<li>(8,27,8,30)</li>
 					<li>(11,27,11,27)</li>
+					<li>(14,27,14,30)</li>
 					<li>(1,28,1,30)</li>
 					<li>(5,28,5,30)</li>
 					<li>(10,28,10,30)</li>
-					<li>(13,28,13,28)</li>
 					<li>(11,29,11,30)</li>
-					<li>(12,30,12,30)</li>
+					<li>(15,30,15,30)</li>
 					<li>(44,30,44,31)</li>
 					<li>(47,30,48,30)</li>
 					<li>(53,30,53,34)</li>
@@ -399,54 +373,670 @@
 					<li>(50,41,50,41)</li>
 				</rects>
 			</CS_WeatheredKemeticTile>
-			<CS_DerelictTile>
+		</terrain>
+	</PrefabDef>
+	<PrefabDef>
+		<defName>CS_RuinHaunters_Mesoamerican</defName>
+		<size>(62, 53)</size>
+		<rotations>North</rotations>
+		<modExtensions>
+			<li Class="CS.RuinHaunters.RuinExtension">
+				<style>AM_Mesoamerican</style>
+				<startCell>(32, 0, 18)</startCell>
+				<roofs>
+					<li>(13,4,16,8)</li>
+					<li>(49,13,56,22)</li>
+					<li>(45,14,48,20)</li>
+					<li>(49,23,53,28)</li>
+					<li>(54,28,56,28)</li>
+				</roofs>
+			</li>
+		</modExtensions>
+		<things>
+			<CS_WeatheredPyramid>
+				<position>(29, 0, 38)</position>
+			</CS_WeatheredPyramid>
+			<Wall>
 				<rects>
-					<li>(16,22,18,24)</li>
-					<li>(37,22,39,52)</li>
-					<li>(19,23,23,51)</li>
-					<li>(32,23,36,51)</li>
-					<li>(15,24,15,30)</li>
-					<li>(24,24,26,51)</li>
-					<li>(28,24,28,53)</li>
-					<li>(40,24,42,26)</li>
-					<li>(14,25,14,52)</li>
-					<li>(17,25,18,52)</li>
-					<li>(27,25,27,53)</li>
-					<li>(29,25,30,52)</li>
-					<li>(31,26,31,51)</li>
-					<li>(13,27,13,27)</li>
-					<li>(16,27,16,52)</li>
-					<li>(41,27,41,36)</li>
-					<li>(42,27,42,33)</li>
-					<li>(43,27,43,28)</li>
-					<li>(12,29,13,29)</li>
-					<li>(13,30,13,30)</li>
-					<li>(40,30,40,53)</li>
-					<li>(43,30,43,30)</li>
-					<li>(13,32,13,32)</li>
-					<li>(15,32,15,51)</li>
-					<li>(42,35,42,36)</li>
-					<li>(13,36,13,39)</li>
-					<li>(41,39,41,44)</li>
-					<li>(42,40,42,40)</li>
-					<li>(42,42,43,43)</li>
-					<li>(43,44,43,44)</li>
-					<li>(42,45,42,46)</li>
-					<li>(12,46,13,50)</li>
-					<li>(41,46,41,46)</li>
-					<li>(41,49,41,52)</li>
-					<li>(13,51,13,51)</li>
-					<li>(42,51,42,52)</li>
-					<li>(19,52,22,52)</li>
-					<li>(26,52,26,52)</li>
-					<li>(33,52,33,52)</li>
-					<li>(35,52,36,52)</li>
-					<li>(20,53,22,53)</li>
-					<li>(29,53,29,53)</li>
-					<li>(34,53,35,53)</li>
-					<li>(39,53,39,53)</li>
+					<li>(13,1,16,1)</li>
+					<li>(18,1,21,1)</li>
+					<li>(13,2,13,4)</li>
+					<li>(21,2,21,4)</li>
+					<li>(0,6,6,6)</li>
+					<li>(13,6,13,8)</li>
+					<li>(0,7,0,7)</li>
+					<li>(14,8,18,8)</li>
+					<li>(0,9,0,10)</li>
+					<li>(3,10,3,16)</li>
+					<li>(10,10,10,13)</li>
+					<li>(49,13,56,13)</li>
+					<li>(49,14,49,16)</li>
+					<li>(56,14,56,24)</li>
+					<li>(10,17,10,25)</li>
+					<li>(49,18,49,23)</li>
+					<li>(3,19,3,24)</li>
+					<li>(50,20,51,20)</li>
+					<li>(53,20,55,20)</li>
+					<li>(49,25,49,28)</li>
+					<li>(12,26,12,29)</li>
+					<li>(56,27,60,27)</li>
+					<li>(50,28,52,28)</li>
+					<li>(54,28,56,28)</li>
+					<li>(60,28,60,29)</li>
+					<li>(1,29,3,29)</li>
+					<li>(6,29,11,29)</li>
+					<li>(51,29,51,30)</li>
+					<li>(60,31,60,32)</li>
+					<li>(51,32,51,35)</li>
+					<li>(52,35,55,35)</li>
 				</rects>
-			</CS_DerelictTile>
+				<stuff>BlocksLimestone</stuff>
+			</Wall>
+			<Column>
+				<positions>
+					<li>(45, 0, 15)</li>
+					<li>(45, 0, 18)</li>
+					<li>(45, 0, 21)</li>
+					<li>(45, 0, 27)</li>
+				</positions>
+				<stuff>BlocksLimestone</stuff>
+			</Column>
+			<SculptureGrand>
+				<positions>
+					<li>(24, 0, 24)</li>
+					<li>(34, 0, 24)</li>
+					<li>(16, 0, 14)</li>
+					<li>(41, 0, 24)</li>
+					<li>(41, 0, 13)</li>
+				</positions>
+				<stuff>BlocksLimestone</stuff>
+				<quality>Poor</quality>
+			</SculptureGrand>
+			<SculptureLarge>
+				<positions>
+					<li>(24, 0, 9)</li>
+					<li>(34, 0, 9)</li>
+					<li>(24, 0, 4)</li>
+					<li>(34, 0, 4)</li>
+					<li>(6, 0, 27)</li>
+					<li>(18, 0, 24)</li>
+				</positions>
+				<stuff>BlocksLimestone</stuff>
+				<quality>Poor</quality>
+			</SculptureLarge>
+			<SculptureSmall>
+				<positions>
+					<li>(50, 0, 19)</li>
+					<li>(55, 0, 14)</li>
+					<li>(50, 0, 27)</li>
+					<li>(55, 0, 27)</li>
+					<li>(14, 0, 7)</li>
+					<li>(52, 0, 34)</li>
+				</positions>
+				<stuff>BlocksLimestone</stuff>
+				<quality>Poor</quality>
+			</SculptureSmall>
+			<Altar_Grand>
+				<position>(23, 0, 18)</position>
+				<stuff>BlocksLimestone</stuff>
+			</Altar_Grand>
+			<Altar_Medium>
+				<position>(52, 0, 26)</position>
+				<stuff>BlocksLimestone</stuff>
+			</Altar_Medium>
+			<Altar_Small>
+				<position>(16, 0, 4)</position>
+				<stuff>BlocksLimestone</stuff>
+			</Altar_Small>
+			<ChunkLimestone>
+				<positions>
+					<li>(5, 0, 17)</li>
+					<li>(11, 0, 14)</li>
+					<li>(2, 0, 24)</li>
+					<li>(57, 0, 24)</li>
+					<li>(58, 0, 35)</li>
+					<li>(61, 0, 31)</li>
+					<li>(20, 0, 6)</li>
+					<li>(46, 0, 25)</li>
+					<li>(44, 0, 14)</li>
+					<li>(15, 0, 25)</li>
+				</positions>
+			</ChunkLimestone>
+			<Filth_RubbleBuilding>
+				<positions>
+					<li>(3, 0, 17)</li>
+					<li>(4, 0, 18)</li>
+					<li>(10, 0, 14)</li>
+					<li>(11, 0, 15)</li>
+					<li>(10, 0, 16)</li>
+					<li>(3, 0, 25)</li>
+					<li>(4, 0, 29)</li>
+					<li>(5, 0, 28)</li>
+					<li>(0, 0, 8)</li>
+					<li>(48, 0, 17)</li>
+					<li>(56, 0, 25)</li>
+					<li>(57, 0, 25)</li>
+					<li>(57, 0, 24)</li>
+					<li>(51, 0, 31)</li>
+					<li>(60, 0, 30)</li>
+					<li>(56, 0, 35)</li>
+					<li>(57, 0, 35)</li>
+					<li>(58, 0, 34)</li>
+					<li>(60, 0, 33)</li>
+					<li>(60, 0, 34)</li>
+					<li>(17, 0, 1)</li>
+					<li>(13, 0, 5)</li>
+					<li>(19, 0, 8)</li>
+					<li>(20, 0, 7)</li>
+					<li>(21, 0, 6)</li>
+					<li>(45, 0, 24)</li>
+					<li>(22, 0, 26)</li>
+					<li>(39, 0, 26)</li>
+				</positions>
+			</Filth_RubbleBuilding>
+		</things>
+		<terrain>
+			<CS_WeatheredMesoamericanFineTile>
+				<rects>
+					<li>(31,0,31,1)</li>
+					<li>(27,1,30,3)</li>
+					<li>(28,4,31,4)</li>
+					<li>(27,5,30,6)</li>
+					<li>(29,7,31,11)</li>
+					<li>(27,8,27,14)</li>
+					<li>(28,8,28,9)</li>
+					<li>(22,11,22,12)</li>
+					<li>(24,11,24,17)</li>
+					<li>(26,11,26,16)</li>
+					<li>(28,11,28,24)</li>
+					<li>(32,11,32,11)</li>
+					<li>(35,11,36,22)</li>
+					<li>(38,11,38,19)</li>
+					<li>(39,11,39,11)</li>
+					<li>(20,12,20,20)</li>
+					<li>(23,12,23,23)</li>
+					<li>(25,12,25,23)</li>
+					<li>(30,12,31,25)</li>
+					<li>(33,12,34,14)</li>
+					<li>(37,12,37,25)</li>
+					<li>(17,13,17,26)</li>
+					<li>(19,13,19,17)</li>
+					<li>(21,13,21,16)</li>
+					<li>(29,13,29,20)</li>
+					<li>(32,13,32,13)</li>
+					<li>(39,13,41,14)</li>
+					<li>(16,14,16,23)</li>
+					<li>(18,14,18,26)</li>
+					<li>(22,14,22,20)</li>
+					<li>(42,14,42,14)</li>
+					<li>(32,15,32,18)</li>
+					<li>(34,15,34,17)</li>
+					<li>(40,15,40,23)</li>
+					<li>(27,16,27,19)</li>
+					<li>(33,16,33,25)</li>
+					<li>(39,16,39,19)</li>
+					<li>(42,16,42,16)</li>
+					<li>(15,17,15,23)</li>
+					<li>(41,17,41,25)</li>
+					<li>(43,17,43,25)</li>
+					<li>(45,17,45,18)</li>
+					<li>(14,18,14,23)</li>
+					<li>(21,18,21,23)</li>
+					<li>(26,18,26,25)</li>
+					<li>(42,18,42,26)</li>
+					<li>(19,19,19,26)</li>
+					<li>(24,19,24,26)</li>
+					<li>(34,19,34,25)</li>
+					<li>(44,19,44,20)</li>
+					<li>(32,20,32,23)</li>
+					<li>(45,20,45,20)</li>
+					<li>(27,21,27,24)</li>
+					<li>(38,21,39,26)</li>
+					<li>(20,22,20,26)</li>
+					<li>(22,22,22,26)</li>
+					<li>(29,22,29,25)</li>
+					<li>(44,22,45,23)</li>
+					<li>(36,23,36,24)</li>
+					<li>(35,24,35,24)</li>
+					<li>(21,25,21,26)</li>
+					<li>(23,25,23,26)</li>
+					<li>(32,25,32,26)</li>
+					<li>(40,25,40,26)</li>
+					<li>(16,26,16,26)</li>
+					<li>(25,26,25,26)</li>
+					<li>(28,26,28,26)</li>
+					<li>(30,26,30,26)</li>
+					<li>(35,26,35,26)</li>
+				</rects>
+			</CS_WeatheredMesoamericanFineTile>
+			<CS_WeatheredMesoamericanTile>
+				<rects>
+					<li>(14,2,20,2)</li>
+					<li>(14,3,15,3)</li>
+					<li>(17,3,17,4)</li>
+					<li>(19,3,19,6)</li>
+					<li>(15,4,16,6)</li>
+					<li>(14,5,14,5)</li>
+					<li>(18,5,18,7)</li>
+					<li>(20,5,20,7)</li>
+					<li>(17,6,17,7)</li>
+					<li>(1,7,2,7)</li>
+					<li>(7,7,8,8)</li>
+					<li>(10,7,11,9)</li>
+					<li>(15,7,15,7)</li>
+					<li>(2,8,2,9)</li>
+					<li>(4,8,4,17)</li>
+					<li>(6,8,6,17)</li>
+					<li>(9,8,9,12)</li>
+					<li>(1,9,1,9)</li>
+					<li>(3,9,3,12)</li>
+					<li>(5,9,5,11)</li>
+					<li>(7,10,8,11)</li>
+					<li>(10,10,10,10)</li>
+					<li>(8,12,8,19)</li>
+					<li>(5,13,5,19)</li>
+					<li>(7,13,7,27)</li>
+					<li>(50,14,50,14)</li>
+					<li>(53,14,53,20)</li>
+					<li>(54,14,55,14)</li>
+					<li>(3,15,3,19)</li>
+					<li>(46,15,46,19)</li>
+					<li>(48,15,49,19)</li>
+					<li>(51,15,52,16)</li>
+					<li>(45,16,45,16)</li>
+					<li>(50,16,50,16)</li>
+					<li>(54,16,55,24)</li>
+					<li>(9,17,9,17)</li>
+					<li>(47,17,47,19)</li>
+					<li>(52,17,52,29)</li>
+					<li>(11,18,13,18)</li>
+					<li>(50,18,50,20)</li>
+					<li>(4,19,4,23)</li>
+					<li>(6,19,6,19)</li>
+					<li>(9,19,9,21)</li>
+					<li>(11,19,12,19)</li>
+					<li>(45,19,45,19)</li>
+					<li>(51,19,51,23)</li>
+					<li>(11,20,11,20)</li>
+					<li>(13,20,13,20)</li>
+					<li>(49,20,49,28)</li>
+					<li>(3,21,3,22)</li>
+					<li>(5,21,6,21)</li>
+					<li>(8,21,8,23)</li>
+					<li>(44,21,48,21)</li>
+					<li>(6,22,6,23)</li>
+					<li>(46,22,48,23)</li>
+					<li>(50,22,50,28)</li>
+					<li>(5,23,5,25)</li>
+					<li>(9,23,9,28)</li>
+					<li>(53,23,53,32)</li>
+					<li>(3,24,3,26)</li>
+					<li>(45,24,46,25)</li>
+					<li>(48,24,48,27)</li>
+					<li>(2,25,2,28)</li>
+					<li>(4,25,4,28)</li>
+					<li>(6,25,6,26)</li>
+					<li>(8,25,8,25)</li>
+					<li>(10,25,11,28)</li>
+					<li>(25,25,25,25)</li>
+					<li>(36,25,36,26)</li>
+					<li>(47,25,47,28)</li>
+					<li>(51,25,51,26)</li>
+					<li>(55,25,55,26)</li>
+					<li>(26,26,26,26)</li>
+					<li>(31,26,31,26)</li>
+					<li>(37,26,37,26)</li>
+					<li>(46,26,46,27)</li>
+					<li>(54,26,54,31)</li>
+					<li>(1,27,1,28)</li>
+					<li>(5,27,5,28)</li>
+					<li>(8,27,8,28)</li>
+					<li>(45,27,45,28)</li>
+					<li>(51,28,51,28)</li>
+					<li>(55,28,55,30)</li>
+					<li>(58,28,58,34)</li>
+					<li>(17,29,17,30)</li>
+					<li>(42,29,42,29)</li>
+					<li>(56,29,56,30)</li>
+					<li>(59,29,59,30)</li>
+					<li>(16,30,16,34)</li>
+					<li>(57,30,57,34)</li>
+					<li>(52,31,52,31)</li>
+					<li>(55,32,55,34)</li>
+					<li>(59,32,59,32)</li>
+					<li>(17,33,17,33)</li>
+					<li>(52,33,52,33)</li>
+					<li>(54,33,54,34)</li>
+					<li>(56,33,56,34)</li>
+					<li>(42,34,43,35)</li>
+					<li>(59,34,59,34)</li>
+					<li>(17,36,17,39)</li>
+					<li>(42,36,42,37)</li>
+					<li>(16,37,16,39)</li>
+					<li>(43,39,43,40)</li>
+					<li>(42,40,42,40)</li>
+					<li>(16,43,17,45)</li>
+					<li>(43,44,43,47)</li>
+					<li>(42,45,42,45)</li>
+					<li>(16,46,16,46)</li>
+					<li>(16,48,16,49)</li>
+					<li>(42,48,42,48)</li>
+					<li>(43,50,43,51)</li>
+					<li>(19,51,19,52)</li>
+					<li>(22,51,25,51)</li>
+					<li>(27,51,27,51)</li>
+					<li>(29,51,31,51)</li>
+					<li>(34,51,35,51)</li>
+					<li>(40,51,42,51)</li>
+					<li>(21,52,21,52)</li>
+					<li>(23,52,26,52)</li>
+					<li>(28,52,30,52)</li>
+					<li>(38,52,38,52)</li>
+					<li>(42,52,42,52)</li>
+				</rects>
+			</CS_WeatheredMesoamericanTile>
+		</terrain>
+	</PrefabDef>
+	<PrefabDef>
+		<defName>CS_RuinHaunters_Neolithic</defName>
+		<size>(58, 45)</size>
+		<rotations>North</rotations>
+		<modExtensions>
+			<li Class="CS.RuinHaunters.RuinExtension">
+				<style>AM_Neolithic</style>
+				<startCell>(28, 0, 24)</startCell>
+				<roofs>
+					<li>(51,34,55,42)</li>
+					<li>(50,35,50,41)</li>
+					<li>(56,35,56,41)</li>
+					<li>(49,36,49,40)</li>
+					<li>(57,36,57,40)</li>
+				</roofs>
+			</li>
+		</modExtensions>
+		<things>
+			<CS_WeatheredMegalith>
+				<positions>
+					<li>(31, 0, 16)</li>
+					<li>(36, 0, 18)</li>
+					<li>(39, 0, 22)</li>
+					<li>(41, 0, 26)</li>
+					<li>(39, 0, 36)</li>
+					<li>(36, 0, 40)</li>
+					<li>(31, 0, 42)</li>
+					<li>(25, 0, 42)</li>
+					<li>(20, 0, 40)</li>
+					<li>(15, 0, 32)</li>
+					<li>(15, 0, 26)</li>
+					<li>(17, 0, 22)</li>
+					<li>(20, 0, 18)</li>
+				</positions>
+			</CS_WeatheredMegalith>
+			<CS_WeatheredStandingStone>
+				<positions>
+					<li>(34, 0, 25)</li>
+					<li>(35, 0, 29)</li>
+					<li>(34, 0, 32)</li>
+					<li>(28, 0, 36)</li>
+					<li>(24, 0, 35)</li>
+					<li>(22, 0, 32)</li>
+					<li>(21, 0, 29)</li>
+					<li>(22, 0, 25)</li>
+					<li>(30, 0, 0)</li>
+					<li>(38, 0, 0)</li>
+					<li>(28, 0, 4)</li>
+					<li>(36, 0, 4)</li>
+					<li>(26, 0, 8)</li>
+					<li>(24, 0, 12)</li>
+					<li>(32, 0, 12)</li>
+				</positions>
+			</CS_WeatheredStandingStone>
+			<Wall>
+				<rects>
+					<li>(13,6,13,7)</li>
+					<li>(15,7,15,9)</li>
+					<li>(16,9,16,11)</li>
+					<li>(15,11,15,11)</li>
+					<li>(13,13,15,13)</li>
+					<li>(12,14,12,14)</li>
+					<li>(2,27,5,27)</li>
+					<li>(1,28,2,28)</li>
+					<li>(6,28,6,28)</li>
+					<li>(1,29,1,29)</li>
+					<li>(7,30,7,32)</li>
+					<li>(6,32,6,32)</li>
+					<li>(51,34,55,34)</li>
+					<li>(50,35,51,35)</li>
+					<li>(55,35,56,35)</li>
+					<li>(49,36,50,36)</li>
+					<li>(56,36,57,36)</li>
+					<li>(57,37,57,40)</li>
+					<li>(49,38,49,40)</li>
+					<li>(50,40,50,41)</li>
+					<li>(56,40,56,41)</li>
+					<li>(51,41,51,42)</li>
+					<li>(55,41,55,42)</li>
+					<li>(52,42,54,42)</li>
+				</rects>
+				<stuff>BlocksMarble</stuff>
+			</Wall>
+			<SculptureLarge>
+				<positions>
+					<li>(24, 0, 30)</li>
+					<li>(32, 0, 30)</li>
+				</positions>
+				<stuff>BlocksMarble</stuff>
+				<quality>Poor</quality>
+			</SculptureLarge>
+			<SculptureSmall>
+				<positions>
+					<li>(52, 0, 36)</li>
+					<li>(14, 0, 11)</li>
+				</positions>
+				<stuff>BlocksMarble</stuff>
+				<quality>Poor</quality>
+			</SculptureSmall>
+			<Altar_Grand>
+				<position>(28, 0, 29)</position>
+				<stuff>BlocksMarble</stuff>
+			</Altar_Grand>
+			<AM_Neolithic_StoneTable_2x2c>
+				<position>(11, 0, 10)</position>
+				<stuff>BlocksMarble</stuff>
+			</AM_Neolithic_StoneTable_2x2c>
+			<ChunkMarble>
+				<positions>
+					<li>(40, 0, 32)</li>
+					<li>(42, 0, 32)</li>
+					<li>(41, 0, 31)</li>
+					<li>(16, 0, 36)</li>
+					<li>(18, 0, 36)</li>
+					<li>(17, 0, 35)</li>
+					<li>(24, 0, 16)</li>
+					<li>(26, 0, 16)</li>
+					<li>(25, 0, 15)</li>
+					<li>(34, 0, 8)</li>
+					<li>(1, 0, 31)</li>
+					<li>(1, 0, 32)</li>
+					<li>(2, 0, 32)</li>
+					<li>(2, 0, 33)</li>
+					<li>(3, 0, 33)</li>
+					<li>(6, 0, 33)</li>
+					<li>(8, 0, 9)</li>
+					<li>(9, 0, 8)</li>
+					<li>(9, 0, 9)</li>
+					<li>(9, 0, 11)</li>
+					<li>(13, 0, 14)</li>
+					<li>(13, 0, 41)</li>
+					<li>(42, 0, 38)</li>
+					<li>(38, 0, 7)</li>
+					<li>(24, 0, 6)</li>
+					<li>(45, 0, 32)</li>
+					<li>(8, 0, 23)</li>
+					<li>(17, 0, 16)</li>
+					<li>(49, 0, 32)</li>
+					<li>(50, 0, 16)</li>
+				</positions>
+			</ChunkMarble>
+			<Filth_RubbleBuilding>
+				<positions>
+					<li>(0, 0, 31)</li>
+					<li>(1, 0, 30)</li>
+					<li>(1, 0, 31)</li>
+					<li>(1, 0, 32)</li>
+					<li>(1, 0, 34)</li>
+					<li>(2, 0, 30)</li>
+					<li>(2, 0, 31)</li>
+					<li>(2, 0, 32)</li>
+					<li>(2, 0, 33)</li>
+					<li>(2, 0, 34)</li>
+					<li>(3, 0, 32)</li>
+					<li>(3, 0, 33)</li>
+					<li>(4, 0, 33)</li>
+					<li>(7, 0, 9)</li>
+					<li>(7, 0, 33)</li>
+					<li>(7, 0, 34)</li>
+					<li>(8, 0, 8)</li>
+					<li>(8, 0, 11)</li>
+					<li>(9, 0, 7)</li>
+					<li>(9, 0, 8)</li>
+					<li>(9, 0, 9)</li>
+					<li>(9, 0, 10)</li>
+					<li>(10, 0, 7)</li>
+					<li>(10, 0, 8)</li>
+					<li>(10, 0, 9)</li>
+					<li>(10, 0, 10)</li>
+					<li>(10, 0, 12)</li>
+					<li>(12, 0, 13)</li>
+					<li>(14, 0, 41)</li>
+					<li>(16, 0, 35)</li>
+					<li>(17, 0, 15)</li>
+					<li>(18, 0, 35)</li>
+					<li>(25, 0, 6)</li>
+					<li>(34, 0, 7)</li>
+					<li>(49, 0, 31)</li>
+				</positions>
+			</Filth_RubbleBuilding>
+			<Filth_Ash>
+				<position>(53, 0, 38)</position>
+			</Filth_Ash>
+		</things>
+		<terrain>
+			<CS_WeatheredNeolithicFloor>
+				<rects>
+					<li>(10,8,10,12)</li>
+					<li>(12,8,14,10)</li>
+					<li>(11,9,11,12)</li>
+					<li>(9,10,9,10)</li>
+					<li>(15,10,15,10)</li>
+					<li>(12,11,12,13)</li>
+					<li>(27,14,29,19)</li>
+					<li>(23,15,26,19)</li>
+					<li>(33,15,33,19)</li>
+					<li>(22,16,22,21)</li>
+					<li>(30,16,32,18)</li>
+					<li>(34,16,35,21)</li>
+					<li>(19,17,19,25)</li>
+					<li>(18,18,18,18)</li>
+					<li>(20,18,21,22)</li>
+					<li>(36,18,37,23)</li>
+					<li>(30,19,30,19)</li>
+					<li>(32,19,32,19)</li>
+					<li>(38,19,39,39)</li>
+					<li>(18,20,18,40)</li>
+					<li>(23,20,24,20)</li>
+					<li>(27,20,28,27)</li>
+					<li>(40,20,40,38)</li>
+					<li>(16,22,17,38)</li>
+					<li>(30,22,30,34)</li>
+					<li>(35,22,35,22)</li>
+					<li>(41,22,41,32)</li>
+					<li>(15,23,15,32)</li>
+					<li>(29,23,29,33)</li>
+					<li>(31,23,32,23)</li>
+					<li>(32,24,32,25)</li>
+					<li>(37,24,37,28)</li>
+					<li>(42,24,42,32)</li>
+					<li>(14,25,14,30)</li>
+					<li>(26,25,26,33)</li>
+					<li>(31,25,31,34)</li>
+					<li>(34,25,36,28)</li>
+					<li>(20,26,20,36)</li>
+					<li>(25,26,25,32)</li>
+					<li>(33,26,33,26)</li>
+					<li>(13,27,13,29)</li>
+					<li>(19,27,19,27)</li>
+					<li>(21,27,21,36)</li>
+					<li>(22,27,22,27)</li>
+					<li>(24,27,24,29)</li>
+					<li>(32,27,32,31)</li>
+					<li>(43,27,43,30)</li>
+					<li>(3,28,3,28)</li>
+					<li>(28,28,28,33)</li>
+					<li>(33,28,33,28)</li>
+					<li>(2,29,2,31)</li>
+					<li>(5,29,6,29)</li>
+					<li>(19,29,19,31)</li>
+					<li>(27,29,27,33)</li>
+					<li>(6,30,6,30)</li>
+					<li>(37,30,37,30)</li>
+					<li>(24,31,24,31)</li>
+					<li>(3,32,4,32)</li>
+					<li>(19,33,19,39)</li>
+					<li>(23,33,24,35)</li>
+					<li>(32,33,32,35)</li>
+					<li>(37,33,37,41)</li>
+					<li>(22,34,22,35)</li>
+					<li>(25,34,25,37)</li>
+					<li>(42,34,42,34)</li>
+					<li>(28,35,28,44)</li>
+					<li>(29,35,29,35)</li>
+					<li>(36,35,36,41)</li>
+					<li>(52,35,54,41)</li>
+					<li>(15,36,15,36)</li>
+					<li>(24,36,24,43)</li>
+					<li>(26,36,27,43)</li>
+					<li>(30,36,30,36)</li>
+					<li>(35,36,35,42)</li>
+					<li>(41,36,41,36)</li>
+					<li>(51,36,51,40)</li>
+					<li>(55,36,55,40)</li>
+					<li>(22,37,23,42)</li>
+					<li>(34,37,34,42)</li>
+					<li>(50,37,50,39)</li>
+					<li>(56,37,56,39)</li>
+					<li>(20,38,20,39)</li>
+					<li>(33,38,33,43)</li>
+					<li>(17,39,17,39)</li>
+					<li>(21,39,21,41)</li>
+					<li>(25,39,25,43)</li>
+					<li>(29,39,30,44)</li>
+					<li>(32,39,32,43)</li>
+					<li>(31,40,31,40)</li>
+					<li>(38,40,38,40)</li>
+					<li>(19,41,19,41)</li>
+					<li>(31,42,31,43)</li>
+					<li>(23,43,23,43)</li>
+				</rects>
+			</CS_WeatheredNeolithicFloor>
+			<PackedDirt>
+				<rects>
+					<li>(33,0,33,7)</li>
+					<li>(34,0,36,0)</li>
+					<li>(32,1,32,8)</li>
+					<li>(35,1,35,3)</li>
+					<li>(36,1,36,1)</li>
+					<li>(34,2,34,5)</li>
+					<li>(31,3,31,10)</li>
+					<li>(30,5,30,15)</li>
+					<li>(29,6,29,8)</li>
+					<li>(28,8,28,13)</li>
+					<li>(27,10,27,13)</li>
+					<li>(29,10,29,13)</li>
+					<li>(26,12,26,12)</li>
+					<li>(26,14,26,14)</li>
+				</rects>
+			</PackedDirt>
 		</terrain>
 	</PrefabDef>
 </Defs>

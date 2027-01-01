@@ -24,6 +24,21 @@
 		</building>
 	</ThingDef>
 	<ThingDef ParentName="CS_WeatheredMonumentBase">
+		<defName>CS_WeatheredSphinx</defName>
+		<label>weathered sphinx</label>
+		<description>A truly colossal statue of a sphinx, a mythical creature with the head of a human, and the body of a lion. It has worn smooth over the ages, and it is far too large to take apart.</description>
+		<graphicData>
+			<texPath>Things/Building/BuildingStyles/Kemetic/AM_Sphynx</texPath>
+			<drawSize>(12,18)</drawSize>
+		</graphicData>
+		<drawOffscreen>true</drawOffscreen>
+		<size>(12,18)</size>
+		<statBases>
+			<MaxHitPoints>50000</MaxHitPoints>
+			<Beauty>1000</Beauty>
+		</statBases>
+	</ThingDef>
+	<ThingDef ParentName="CS_WeatheredMonumentBase">
 		<defName>CS_SealedPyramid</defName>
 		<label>sealed pyramid</label>
 		<description>A stone structure whose outer surfaces are triangular and converge to a single step at the top. The entrance has been sealed shut, and the stones are too large to take apart.</description>
@@ -39,53 +54,56 @@
 		</statBases>
 	</ThingDef>
 	<ThingDef ParentName="CS_WeatheredMonumentBase">
-		<defName>CS_DerelictPyramid</defName>
-		<label>derelict pyramid</label>
-		<description>A truly colossal metallic structure whose outer surfaces are triangular and converge to a single step at the top. There is no way inside, and it is far too large to take apart.</description>
+		<defName>CS_WeatheredPyramid</defName>
+		<label>weathered pyramid</label>
+		<description>A truly colossal stepped pyramid with long stairways leading up to a temple at the top. It has worn down over the ages, and it is far too large to take apart.</description>
 		<graphicData>
-			<texPath>Things/Building/BuildingStyles/Kemetic/AM_FuturePyramid</texPath>
+			<texPath>Things/Building/BuildingStyles/Mesoamerican/AM_MesoamericanPyramid</texPath>
 			<drawSize>(24,24)</drawSize>
-			<shaderType>CutoutComplex</shaderType>
-			<color>(128,126,120)</color>
 		</graphicData>
 		<drawOffscreen>true</drawOffscreen>
 		<size>(24,24)</size>
 		<statBases>
-			<MaxHitPoints>100000</MaxHitPoints>
+			<MaxHitPoints>75000</MaxHitPoints>
 			<Beauty>1000</Beauty>
 		</statBases>
 	</ThingDef>
 	<ThingDef ParentName="CS_WeatheredMonumentBase">
-		<defName>CS_DerelictObelisk</defName>
-		<label>derelict obelisk</label>
-		<description>A huge metallic obelisk. It is fused to the ground and can't be taken apart.</description>
+		<defName>CS_WeatheredMegalith</defName>
+		<label>weathered megalith</label>
+		<description>A large stone from a prehistoric monument, carved with old symbols. It has worn down over the ages, and it is far too large to take apart.</description>
 		<graphicData>
-			<texPath>Things/Building/BuildingStyles/Kemetic/AM_FutureObelisk</texPath>
-			<drawSize>(7,7)</drawSize>
-			<shaderType>CutoutComplex</shaderType>
-			<color>(128,126,120)</color>
+			<graphicClass>Graphic_Random</graphicClass>
+			<texPath>Things/Building/BuildingStyles/Neolithic/Megaliths</texPath>
+			<color>(158,160,157)</color>
+			<drawSize>(5,5)</drawSize>
 		</graphicData>
-		<altitudeLayer>MoteOverhead</altitudeLayer>
-		<size>(1,4)</size>
+		<fillPercent>0.75</fillPercent>
+		<size>(3,3)</size>
 		<statBases>
-			<MaxHitPoints>5000</MaxHitPoints>
+			<MaxHitPoints>3000</MaxHitPoints>
 			<Beauty>50</Beauty>
 		</statBases>
 	</ThingDef>
 	<ThingDef ParentName="CS_WeatheredMonumentBase">
-		<defName>CS_DerelictStele</defName>
-		<label>derelict stele</label>
-		<description>A huge metallic stele. It is fused to the ground and can't be taken apart.</description>
+		<defName>CS_WeatheredStandingStone</defName>
+		<label>weathered standing stone</label>
+		<description>A tall stone set upright in the ground long ago, carved with old symbols and worn down over the ages.</description>
 		<graphicData>
-			<texPath>Things/Building/BuildingStyles/Kemetic/AM_FutureStele</texPath>
-			<drawSize>(5,5)</drawSize>
-			<shaderType>CutoutComplex</shaderType>
-			<color>(128,126,120)</color>
+			<texPath>Things/Building/BuildingStyles/Neolithic/AM_NeolithicColumn</texPath>
+			<color>(158,160,157)</color>
+			<drawSize>(1,2)</drawSize>
+			<drawOffset>(0,0,0.5)</drawOffset>
 		</graphicData>
-		<size>(3,3)</size>
+		<fillPercent>0.5</fillPercent>
+		<size>(1,1)</size>
 		<statBases>
-			<MaxHitPoints>5000</MaxHitPoints>
-			<Beauty>50</Beauty>
+			<MaxHitPoints>300</MaxHitPoints>
+			<Beauty>5</Beauty>
 		</statBases>
+		<building>
+			<deconstructible>true</deconstructible>
+			<alwaysDeconstructible>true</alwaysDeconstructible>
+		</building>
 	</ThingDef>
 </Defs>

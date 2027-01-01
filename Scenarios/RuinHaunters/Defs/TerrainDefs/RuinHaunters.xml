@@ -24,10 +24,24 @@
 		<color>(126,104,94)</color>
 	</TerrainDef>
 	<TerrainDef ParentName="CS_WeatheredTileBase">
-		<defName>CS_DerelictTile</defName>
-		<label>derelict metal tile</label>
-		<description>Metal plates with a hexagonal pattern, worn dull by the ages.</description>
-		<texturePath>Terrain/Surfaces/AM_FutureKemeticFloor</texturePath>
-		<renderPrecedence>228</renderPrecedence>
+		<defName>CS_WeatheredMesoamericanFineTile</defName>
+		<label>weathered mesoamerican fine tile</label>
+		<description>Fine stone tiles in a mesoamerican style, cracked and worn by the ages.</description>
+		<texturePath>Terrain/Surfaces/AM_MesoamericanFineStoneTiles</texturePath>
+		<color>(158,153,135)</color>
+	</TerrainDef>
+	<TerrainDef ParentName="CS_WeatheredTileBase">
+		<defName>CS_WeatheredMesoamericanTile</defName>
+		<label>weathered mesoamerican tile</label>
+		<description>Stone tiles in a mesoamerican style, cracked and worn by the ages.</description>
+		<texturePath>Terrain/Surfaces/AM_MesoamericanStoneTiles</texturePath>
+		<color>(158,153,135)</color>
+	</TerrainDef>
+	<TerrainDef ParentName="CS_WeatheredTileBase">
+		<defName>CS_WeatheredNeolithicFloor</defName>
+		<label>weathered neolithic dirt floor</label>
+		<description>Rough, packed dirt in a neolithic style, worn by the ages.</description>
+		<texturePath>Terrain/Surfaces/AM_PackedDirt</texturePath>
+		<color>(150,150,147)</color>
 	</TerrainDef>
 </Defs>

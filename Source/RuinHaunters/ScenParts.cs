@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using CS.Common;
 using RimWorld;
+using RimWorld.Planet;
 using Verse;
 
 namespace CS.RuinHaunters
@@ -15,11 +16,30 @@ namespace CS.RuinHaunters
 
 	public class ScenPart_StartingRuin : ScenPart_StartingPrefab
 	{
+		private const float ColdBelow = 5f;
+		private const float HotAbove = 22f;
+		private const float DryRainfall = 600f;
+		private const float HotDryRainfall = 2000f;
+
 		private static readonly FloatRange Condition = new FloatRange(0.4f, 0.9f);
+
+		public PrefabDef dryPrefab;
+		public PrefabDef coldPrefab;
 
 		private RuinExtension ruin;
 
 		protected override Faction Owner => null;
+
+		public override void ExposeData()
+		{
+			base.ExposeData();
+			Scribe_Defs.Look(ref dryPrefab, "dryPrefab");
+			Scribe_Defs.Look(ref coldPrefab, "coldPrefab");
+		}
+
+		public override bool HasNullDefs() => base.HasNullDefs() || dryPrefab == null || coldPrefab == null;
+
+		public override int GetHashCode() => base.GetHashCode() ^ (dryPrefab?.GetHashCode() ?? 0) ^ (coldPrefab?.GetHashCode() ?? 0);
 
 		public override IEnumerable<string> GetSummaryListEntries(string tag)
 		{
@@ -29,8 +49,9 @@ namespace CS.RuinHaunters
 		public override void GenerateIntoMap(Map map)
 		{
 			if (Find.GameInitData == null) return;
-			ruin = prefab.GetModExtension<RuinExtension>();
-			Place(map, prefab, ruin.startCell, ruin.roofs);
+			var chosen = PrefabFor(map.TileInfo);
+			ruin = chosen.GetModExtension<RuinExtension>();
+			Place(map, chosen, ruin.startCell, ruin.roofs);
 		}
 
 		public override void PostMapGenerate(Map map)
@@ -42,7 +63,7 @@ namespace CS.RuinHaunters
 
 		protected override void ClearGround(Map map, PrefabDef prefab, CellRect rect)
 		{
-			var ground = IsDry(map) ? TerrainDefOf.Sand : TerrainDefOf.Soil;
+			var ground = IsSandy(map) ? TerrainDefOf.Sand : TerrainDefOf.Soil;
 			var built = prefab.GetThings().SelectMany(t => GenAdj.OccupiedRect(t.cell, Rot4.North.Rotated(t.data.relativeRotation), t.data.def.size).Cells)
 				.Concat(prefab.GetTerrain().Select(t => t.cell)).Select(c => rect.Min + c).ToHashSet();
 			foreach (var cell in rect.ExpandedBy(1))
@@ -63,6 +84,12 @@ namespace CS.RuinHaunters
 			if (thing.def.MadeFromStuff) thing.HitPoints = (int)(thing.MaxHitPoints * Condition.RandomInRange);
 		}
 
-		private static bool IsDry(Map map) => map.Biome.terrainsByFertility.Any(t => t.terrain == TerrainDefOf.Sand);
+		private PrefabDef PrefabFor(Tile tile)
+		{
+			if (tile.temperature < ColdBelow) return coldPrefab;
+			return tile.rainfall < (tile.temperature < HotAbove ? DryRainfall : HotDryRainfall) ? dryPrefab : prefab;
+		}
+
+		private static bool IsSandy(Map map) => map.Biome.terrainsByFertility.Any(t => t.terrain == TerrainDefOf.Sand);
 	}
 }
