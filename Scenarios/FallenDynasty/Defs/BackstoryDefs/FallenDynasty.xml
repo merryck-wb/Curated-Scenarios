@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<BackstoryDef>
+		<defName>CS_PalaceChild</defName>
+		<title>palace child</title>
+		<titleShort>royal</titleShort>
+		<description>[PAWN_nameDef] grew up in the palace with servants, tutors, and far too many cats. [PAWN_pronoun] learned early how to get what [PAWN_pronoun] wanted from people.</description>
+		<slot>Childhood</slot>
+		<spawnCategories>
+			<li>CS_Royal</li>
+		</spawnCategories>
+		<skillGains>
+			<Social>3</Social>
+			<Animals>1</Animals>
+		</skillGains>
+	</BackstoryDef>
+	<BackstoryDef>
+		<defName>CS_TempleStudent</defName>
+		<title>temple student</title>
+		<titleShort>student</titleShort>
+		<description>[PAWN_nameDef] was sent to the temple at a young age. The priests taught [PAWN_objective] to read, write, and follow the stars, and woke [PAWN_objective] with a stick whenever [PAWN_pronoun] fell asleep at prayers.</description>
+		<slot>Childhood</slot>
+		<spawnCategories>
+			<li>CS_Royal</li>
+		</spawnCategories>
+		<skillGains>
+			<Intellectual>3</Intellectual>
+			<Artistic>1</Artistic>
+		</skillGains>
+	</BackstoryDef>
+	<BackstoryDef>
+		<defName>CS_ShelteredHeir</defName>
+		<title>sheltered heir</title>
+		<titleShort>sheltered</titleShort>
+		<description>Two older siblings had died of fever, so [PAWN_nameDef] was hardly ever allowed out of the palace. Servants dressed [PAWN_objective], fed [PAWN_objective], and picked up whatever [PAWN_pronoun] dropped.</description>
+		<slot>Childhood</slot>
+		<spawnCategories>
+			<li>CS_Royal</li>
+		</spawnCategories>
+		<skillGains>
+			<Artistic>3</Artistic>
+			<Intellectual>2</Intellectual>
+		</skillGains>
+		<workDisables>Cleaning, Hauling</workDisables>
+	</BackstoryDef>
+	<BackstoryDef>
+		<defName>CS_CrownHeir</defName>
+		<title>crown heir</title>
+		<titleShort>heir</titleShort>
+		<description>As heir to the throne, [PAWN_nameDef] sat in on every audience. [PAWN_pronoun] learned how to settle disputes, count grain, and flatter ambassadors, and [PAWN_pronoun] got very good at looking interested.</description>
+		<slot>Adulthood</slot>
+		<spawnCategories>
+			<li>CS_Royal</li>
+		</spawnCategories>
+		<bodyTypeMale>Male</bodyTypeMale>
+		<bodyTypeFemale>Female</bodyTypeFemale>
+		<skillGains>
+			<Social>5</Social>
+			<Intellectual>3</Intellectual>
+		</skillGains>
+		<requiredWorkTags>Social</requiredWorkTags>
+	</BackstoryDef>
+	<BackstoryDef>
+		<defName>CS_HighPriest</defName>
+		<title>high priest</title>
+		<titleFemale>high priestess</titleFemale>
+		<titleShort>priest</titleShort>
+		<titleShortFemale>priestess</titleShortFemale>
+		<description>[PAWN_nameDef] ran the great temple. [PAWN_pronoun] led the daily offerings, treated the sick, and kept a close eye on the temple's gold. Anyone who came for medicine was expected to leave something for the gods.</description>
+		<slot>Adulthood</slot>
+		<spawnCategories>
+			<li>CS_Royal</li>
+		</spawnCategories>
+		<bodyTypeMale>Male</bodyTypeMale>
+		<bodyTypeFemale>Female</bodyTypeFemale>
+		<skillGains>
+			<Medicine>4</Medicine>
+			<Social>3</Social>
+		</skillGains>
+		<requiredWorkTags>Caring</requiredWorkTags>
+	</BackstoryDef>
+	<BackstoryDef>
+		<defName>CS_RoyalArchitect</defName>
+		<title>royal architect</title>
+		<titleShort>architect</titleShort>
+		<description>[PAWN_nameDef] was in charge of the kingdom's temples, canals, and statues. [PAWN_pronoun] could spot a crooked column from across a courtyard, and [PAWN_pronoun] always had it taken down.</description>
+		<slot>Adulthood</slot>
+		<spawnCategories>
+			<li>CS_Royal</li>
+		</spawnCategories>
+		<bodyTypeMale>Male</bodyTypeMale>
+		<bodyTypeFemale>Female</bodyTypeFemale>
+		<skillGains>
+			<Construction>5</Construction>
+			<Artistic>3</Artistic>
+		</skillGains>
+		<requiredWorkTags>Constructing</requiredWorkTags>
+	</BackstoryDef>
+	<BackstoryDef>
+		<defName>CS_ArmyCommander</defName>
+		<title>army commander</title>
+		<titleShort>commander</titleShort>
+		<description>[PAWN_nameDef] led the pharaoh's army and won two border wars. [PAWN_pronoun] had both victories carved into the temple walls, with [PAWN_objective]self drawn a little larger than [PAWN_pronoun] should have been.</description>
+		<slot>Adulthood</slot>
+		<spawnCategories>
+			<li>CS_Royal</li>
+		</spawnCategories>
+		<bodyTypeMale>Male</bodyTypeMale>
+		<bodyTypeFemale>Female</bodyTypeFemale>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Melee>4</Melee>
+		</skillGains>
+		<requiredWorkTags>Violent</requiredWorkTags>
+	</BackstoryDef>
+</Defs>

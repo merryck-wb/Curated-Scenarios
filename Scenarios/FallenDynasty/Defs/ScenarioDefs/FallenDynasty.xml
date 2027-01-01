@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>CS_FallenDynasty</defName>
+		<label>Fallen Dynasty</label>
+		<description>Your family ruled the river for centuries. When the pharaoh died, your procession set out for the royal tomb, with priests bearing the cedar coffin and camels carrying the grave goods. Halfway there, a wall of sand swallowed the valley. You and two slaves pulled your parent's wrapped body from the fallen coffin, lashed it to the nearest camel, and stumbled into a cave. When the wind finally died, the city was gone under the dunes. Only the heads of the tallest statues still showed above the sand. Your kingdom is two slaves and a camel now, and the pharaoh still needs a tomb.\n\nNote: Since you start with only one free person, this is a difficult scenario.</description>
+		<modExtensions>
+			<li Class="ProgressionScenarios.ScenarioExtension" MayRequire="ferny.ProgressionScenarios">
+				<iconPath>CS_FallenDynasty</iconPath>
+			</li>
+		</modExtensions>
+		<scenario>
+			<summary>Three survivors of a buried kingdom look for a place to lay their pharaoh to rest.</summary>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>CS_FallenDynasty</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>Your family ruled the river for centuries. When the pharaoh died, your procession set out for the royal tomb, with priests bearing the cedar coffin and camels carrying the grave goods. Halfway there, a wall of sand swallowed the valley. You and two slaves pulled your parent's wrapped body from the fallen coffin, lashed it to the nearest camel, and stumbled into a cave.\n\nWhen the wind finally died, the city was gone under the dunes. Only the heads of the tallest statues still showed above the sand. Your kingdom is two slaves and a camel now, and the pharaoh still needs a tomb.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+				<li Class="CS.FallenDynasty.ScenPart_ConfigureRulerAndSlaves">
+					<def>CS_ConfigureRulerAndSlaves</def>
+					<pawnChoiceCount>3</pawnChoiceCount>
+					<kindCounts>
+						<li>
+							<kindDef>CS_DynastyRuler</kindDef>
+							<count>1</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+						<li>
+							<kindDef>CS_DynastySlave</kindDef>
+							<count>2</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+					</kindCounts>
+					<slaveKind>CS_DynastySlave</slaveKind>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>Standing</method>
+					<visible>false</visible>
+				</li>
+				<li Class="CS.FallenDynasty.ScenPart_StartingMummy">
+					<def>CS_StartingMummy</def>
+					<childKind>CS_DynastyRuler</childKind>
+					<maleDef>AM_MummyMale</maleDef>
+					<femaleDef>AM_MummyFemale</femaleDef>
+					<stuff>Cloth</stuff>
+					<quality>Good</quality>
+					<daysDead>70</daysDead>
+					<summaryLabel>the pharaoh's mummy</summaryLabel>
+				</li>
+				<li Class="ScenPart_StartingAnimal">
+					<def>StartingAnimal</def>
+					<animalKind>Dromedary</animalKind>
+					<count>1</count>
+					<bondToRandomPlayerPawnChance>0</bondToRandomPlayerPawnChance>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Pemmican</thingDef>
+					<count>300</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineHerbal</thingDef>
+					<count>10</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Gold</thingDef>
+					<count>200</count>
+				</li>
+				<li Class="CS.FallenDynasty.ScenPart_StartingStyledThing">
+					<def>CS_StartingStyledThing</def>
+					<thingDef>Bow_Short</thingDef>
+					<quality>Good</quality>
+					<count>1</count>
+					<styleDef>AM_Kemetic_Bow</styleDef>
+				</li>
+				<li Class="CS.FallenDynasty.ScenPart_StartingStyledThing">
+					<def>CS_StartingStyledThing</def>
+					<thingDef>SculptureSmall</thingDef>
+					<stuff>BlocksSandstone</stuff>
+					<quality>Excellent</quality>
+					<count>1</count>
+					<styleDef>AM_Kemetic_SculptureSmall</styleDef>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Healroot_SeedBundle</thingDef>
+				</li>
+				<li Class="ProgressionAgriculture.ScenPart_StartingSeeds" MayRequire="ferny.progressionagriculture">
+					<def>Ferny_StartingSeeds</def>
+					<thingDef>Plant_Cotton_SeedBundle</thingDef>
+				</li>
+				<li Class="RandomVegetables.ScenPart_RandomSeedBundles" MayRequire="ferny.progressionagriculture">
+					<def>RandomSeedBundles</def>
+					<_itemCount>1</_itemCount>
+				</li>
+				<li Class="UIRethemed.LoadingScreen.ScenPart_LoadingBackground" MayRequire="LazyFridayStudio.UIRethemed.LoadingScreen">
+					<def>UIRethemedLoadingScreen_Background</def>
+					<background>Neolithic</background>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+</Defs>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ScenPartDef>
+		<defName>CS_ConfigureRulerAndSlaves</defName>
+		<label>starting ruler and slaves</label>
+		<scenPartClass>CS.FallenDynasty.ScenPart_ConfigureRulerAndSlaves</scenPartClass>
+		<pageClass>Page_ConfigureStartingPawns</pageClass>
+		<summaryPriority>500</summaryPriority>
+		<category>Fixed</category>
+	</ScenPartDef>
+	<ScenPartDef>
+		<defName>CS_StartingMummy</defName>
+		<label>starting mummy</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.FallenDynasty.ScenPart_StartingMummy</scenPartClass>
+	</ScenPartDef>
+	<ScenPartDef>
+		<defName>CS_StartingStyledThing</defName>
+		<label>start with styled item</label>
+		<category>Fixed</category>
+		<scenPartClass>CS.FallenDynasty.ScenPart_StartingStyledThing</scenPartClass>
+	</ScenPartDef>
+</Defs>

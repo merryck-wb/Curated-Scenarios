@@ -3,6 +3,7 @@
 	<v1.7>
 		<li>Common</li>
 		<li IfModActiveAll="Sarg.AlphaMemes,OskarPotocki.VFE.Tribals">Scenarios/RuinHaunters</li>
+		<li IfModActiveAll="Sarg.AlphaMemes">Scenarios/FallenDynasty</li>
 		<li IfModActiveAll="vanillaquestsexpanded.cryptoforge">Scenarios/AwakenedCryptowarrior</li>
 		<li IfModActiveAll="vanillaracesexpanded.archon,Ludeon.RimWorld.Anomaly">Scenarios/VoidHunt</li>
 		<li IfModActiveAll="OskarPotocki.VFE.Classical">Scenarios/LostLegion</li>
